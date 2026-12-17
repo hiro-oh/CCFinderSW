@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/config-only
+-l	ruby
+-o	phase1-tree-sitter-eval/results/ruby
+-t	50
+-charset	UTF-8
+#rule_constructor
+ruby{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	3	7	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/config-only/ruby.rb
+#clone_sets

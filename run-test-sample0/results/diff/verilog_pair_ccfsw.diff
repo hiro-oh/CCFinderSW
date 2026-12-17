@@ -1,0 +1,24 @@
+--- results/antlr/verilog_pair_ccfsw.txt	2026-05-21 05:25:02.538168802 +0900
++++ results/tree-sitter/verilog_pair_ccfsw.txt	2026-05-21 05:25:06.823013462 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/verilog
++-d	run-test-sample/tree-sitter/verilog
+ -l	verilog
+--o	run-test-sample/results/antlr/verilog_pair
++-o	run-test-sample/results/tree-sitter/verilog_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	12	71	/media/workspace/master/CCFinderSW/run-test-sample/antlr/verilog/sample_a.v
+-1	12	71	/media/workspace/master/CCFinderSW/run-test-sample/antlr/verilog/sample_b.v
++0	12	71	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/verilog/sample_a.v
++1	12	71	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/verilog/sample_b.v
+ #clone_pairs
+ cloneID:1
+ 	0:2,2 - 13,12

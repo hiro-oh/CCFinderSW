@@ -10,7 +10,10 @@ import treesitter.TreeSitterRanges;
 
 import java.io.File;
 import java.io.IOException;
+import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
 import java.nio.file.LinkOption;
+import java.nio.file.Path;
 import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.stream.IntStream;
@@ -77,6 +80,23 @@ public class Lexer {
         for (int i = 1; i < max; i++) {
             fd.NGramIndexList[i] = fd.NGramCountList[i - 1] + fd.NGramIndexList[i - 1];
         }
+    }
+
+    private void saveRemovedSource(String eachTargetPath, String removedSource) {
+        try {
+            Path repoDir = getRepoDir();
+            Path base = repoDir.resolve("run-test-sample").resolve("antlr").resolve("litmus").resolve("intermediate");
+            Files.createDirectories(base.resolve(or.getLanguage()));
+            String filename = new File(eachTargetPath).getName();
+            Files.writeString(base.resolve(or.getLanguage()).resolve(filename + "_removedSource.txt"), removedSource, StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            System.out.println("Failed to write removedSource: " + e.getMessage());
+        }
+    }
+
+    private Path getRepoDir() {
+        String repoDir = System.getProperty("ccfindersw.repo.dir");
+        return repoDir != null ? Paths.get(repoDir) : Paths.get(System.getProperty("user.dir"));
     }
 
     /**
@@ -198,6 +218,8 @@ public class Lexer {
         String removedSource = or.als.isRecursive
                 ? CommentsRemoverUsingRegex.getCommentRemoverRecursive(eachTargetPath, or.getCharset(), or.als.skipRegex, or.als.strRegex)
                 : CommentsRemoverUsingRegex.getCommentRemover(eachTargetPath, or.getCharset(), or.als.skipRegex, or.als.strRegex);
+        saveRemovedSource(eachTargetPath, removedSource);
+        System.out.println("removedSource length = " + removedSource.length() + " for " + eachTargetPath);
 
         //necessary reservedRegex
         PreProcessEase ppe = new PreProcessEase(or.als.reservedRegex, or.als.strRegex);

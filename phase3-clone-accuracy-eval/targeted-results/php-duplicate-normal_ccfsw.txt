@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/php-duplicate
+-l	php
+-o	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted-results/php-duplicate-normal
+-t	50
+-charset	UTF-8
+#rule_constructor
+php{
+	comment_file	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/runtime/dist/comment/php_comment.txt
+	reserved_file	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/runtime/dist/reserved/php_reserved.txt
+}
+#source_files
+0	20	88	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/php-duplicate/original.php
+1	20	88	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/php-duplicate/mutant.php
+#clone_pairs
+cloneID:1
+	0:2,2 - 21,5
+	1:2,2 - 21,5
+cloneID:1
+	1:2,2 - 21,5
+	0:2,2 - 21,5

@@ -1,0 +1,24 @@
+--- results/antlr/scala_pair_ccfsw.txt	2026-05-21 05:24:54.299469902 +0900
++++ results/tree-sitter/scala_pair_ccfsw.txt	2026-05-21 05:24:58.475316887 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/scala
++-d	run-test-sample/tree-sitter/scala
+ -l	scala
+--o	run-test-sample/results/antlr/scala_pair
++-o	run-test-sample/results/tree-sitter/scala_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	17	87	/media/workspace/master/CCFinderSW/run-test-sample/antlr/scala/sample_a.scala
+-1	17	87	/media/workspace/master/CCFinderSW/run-test-sample/antlr/scala/sample_b.scala
++0	17	87	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/scala/sample_a.scala
++1	17	87	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/scala/sample_b.scala
+ #clone_pairs
+ cloneID:1
+ 	0:2,2 - 18,4

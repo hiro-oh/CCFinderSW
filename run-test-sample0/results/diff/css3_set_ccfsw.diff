@@ -1,0 +1,24 @@
+--- results/antlr/css3_set_ccfsw.txt	2026-05-21 05:24:34.913191260 +0900
++++ results/tree-sitter/css3_set_ccfsw.txt	2026-05-21 05:24:35.650163505 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/css3
++-d	run-test-sample/tree-sitter/css3
+ -l	css3
+--o	run-test-sample/results/antlr/css3_set
++-o	run-test-sample/results/tree-sitter/css3_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	23	92	/media/workspace/master/CCFinderSW/run-test-sample/antlr/css3/sample_b.css
+-1	23	92	/media/workspace/master/CCFinderSW/run-test-sample/antlr/css3/sample_a.css
++0	23	89	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/css3/sample_b.css
++1	23	89	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/css3/sample_a.css
+ #clone_sets
+ cloneID:1
+ 	0:1,1 - 23,3

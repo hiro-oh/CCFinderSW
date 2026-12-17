@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/java9
+-l	java9
+-o	run-test-sample/results/tree-sitter/java9_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+java9{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	20	108	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/java9/sample_b.java
+1	20	108	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/java9/sample_a.java
+#clone_pairs
+cloneID:1
+	0:2,2 - 21,4
+	1:2,2 - 21,4
+cloneID:1
+	1:2,2 - 21,4
+	0:2,2 - 21,4

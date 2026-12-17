@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/config-only
+-l	bash
+-o	phase1-tree-sitter-eval/results/bash
+-t	50
+-charset	UTF-8
+#rule_constructor
+bash{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	1	9	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/config-only/bash.sh
+#clone_sets

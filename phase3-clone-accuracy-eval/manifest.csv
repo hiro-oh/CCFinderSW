@@ -1,0 +1,801 @@
+case_id,language,granularity,operator_id,operator,clone_type,description,origin,original_lines,mutant_lines,case_dir
+c_block_025_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mCC_BT/c_block_025_mCC_BT
+c_block_032_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mCC_BT/c_block_032_mCC_BT
+c_block_033_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mCC_BT/c_block_033_mCC_BT
+c_block_044_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mCC_BT/c_block_044_mCC_BT
+c_block_046_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mCC_BT/c_block_046_mCC_BT
+c_block_049_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mCC_BT/c_block_049_mCC_BT
+c_block_053_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mCC_BT/c_block_053_mCC_BT
+c_block_075_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mCC_BT/c_block_075_mCC_BT
+c_block_078_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mCC_BT/c_block_078_mCC_BT
+c_block_079_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mCC_BT/c_block_079_mCC_BT
+c_block_082_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mCC_BT/c_block_082_mCC_BT
+c_block_143_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mCC_BT/c_block_143_mCC_BT
+c_block_173_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mCC_BT/c_block_173_mCC_BT
+c_block_184_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mCC_BT/c_block_184_mCC_BT
+c_block_202_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mCC_BT/c_block_202_mCC_BT
+c_block_224_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mCC_BT/c_block_224_mCC_BT
+c_block_231_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mCC_BT/c_block_231_mCC_BT
+c_block_238_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mCC_BT/c_block_238_mCC_BT
+c_block_240_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mCC_BT/c_block_240_mCC_BT
+c_block_250_mCC_BT,c,block,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mCC_BT/c_block_250_mCC_BT
+c_block_025_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mCC_EOL/c_block_025_mCC_EOL
+c_block_032_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mCC_EOL/c_block_032_mCC_EOL
+c_block_033_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mCC_EOL/c_block_033_mCC_EOL
+c_block_044_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mCC_EOL/c_block_044_mCC_EOL
+c_block_046_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mCC_EOL/c_block_046_mCC_EOL
+c_block_049_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mCC_EOL/c_block_049_mCC_EOL
+c_block_053_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mCC_EOL/c_block_053_mCC_EOL
+c_block_075_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mCC_EOL/c_block_075_mCC_EOL
+c_block_078_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mCC_EOL/c_block_078_mCC_EOL
+c_block_079_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mCC_EOL/c_block_079_mCC_EOL
+c_block_082_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mCC_EOL/c_block_082_mCC_EOL
+c_block_143_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mCC_EOL/c_block_143_mCC_EOL
+c_block_173_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mCC_EOL/c_block_173_mCC_EOL
+c_block_184_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mCC_EOL/c_block_184_mCC_EOL
+c_block_202_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mCC_EOL/c_block_202_mCC_EOL
+c_block_224_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mCC_EOL/c_block_224_mCC_EOL
+c_block_231_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mCC_EOL/c_block_231_mCC_EOL
+c_block_238_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mCC_EOL/c_block_238_mCC_EOL
+c_block_240_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mCC_EOL/c_block_240_mCC_EOL
+c_block_250_mCC_EOL,c,block,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mCC_EOL/c_block_250_mCC_EOL
+c_block_025_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,113,datasets/c/block/mCF_A/c_block_025_mCF_A
+c_block_032_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,94,datasets/c/block/mCF_A/c_block_032_mCF_A
+c_block_033_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,44,datasets/c/block/mCF_A/c_block_033_mCF_A
+c_block_044_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,43,datasets/c/block/mCF_A/c_block_044_mCF_A
+c_block_046_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,88,datasets/c/block/mCF_A/c_block_046_mCF_A
+c_block_049_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,42,datasets/c/block/mCF_A/c_block_049_mCF_A
+c_block_053_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,73,datasets/c/block/mCF_A/c_block_053_mCF_A
+c_block_075_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,39,datasets/c/block/mCF_A/c_block_075_mCF_A
+c_block_078_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,77,datasets/c/block/mCF_A/c_block_078_mCF_A
+c_block_079_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,107,datasets/c/block/mCF_A/c_block_079_mCF_A
+c_block_082_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,64,datasets/c/block/mCF_A/c_block_082_mCF_A
+c_block_143_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,113,datasets/c/block/mCF_A/c_block_143_mCF_A
+c_block_173_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,48,datasets/c/block/mCF_A/c_block_173_mCF_A
+c_block_184_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,46,datasets/c/block/mCF_A/c_block_184_mCF_A
+c_block_202_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,30,datasets/c/block/mCF_A/c_block_202_mCF_A
+c_block_224_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,59,datasets/c/block/mCF_A/c_block_224_mCF_A
+c_block_231_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,76,datasets/c/block/mCF_A/c_block_231_mCF_A
+c_block_238_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,78,datasets/c/block/mCF_A/c_block_238_mCF_A
+c_block_240_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,62,datasets/c/block/mCF_A/c_block_240_mCF_A
+c_block_250_mCF_A,c,block,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,103,datasets/c/block/mCF_A/c_block_250_mCF_A
+c_block_025_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,111,datasets/c/block/mCF_R/c_block_025_mCF_R
+c_block_032_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,92,datasets/c/block/mCF_R/c_block_032_mCF_R
+c_block_033_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,42,datasets/c/block/mCF_R/c_block_033_mCF_R
+c_block_044_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,41,datasets/c/block/mCF_R/c_block_044_mCF_R
+c_block_046_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,86,datasets/c/block/mCF_R/c_block_046_mCF_R
+c_block_049_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,40,datasets/c/block/mCF_R/c_block_049_mCF_R
+c_block_053_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,71,datasets/c/block/mCF_R/c_block_053_mCF_R
+c_block_075_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,37,datasets/c/block/mCF_R/c_block_075_mCF_R
+c_block_078_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,75,datasets/c/block/mCF_R/c_block_078_mCF_R
+c_block_079_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,105,datasets/c/block/mCF_R/c_block_079_mCF_R
+c_block_082_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,62,datasets/c/block/mCF_R/c_block_082_mCF_R
+c_block_143_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,111,datasets/c/block/mCF_R/c_block_143_mCF_R
+c_block_173_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,46,datasets/c/block/mCF_R/c_block_173_mCF_R
+c_block_184_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,44,datasets/c/block/mCF_R/c_block_184_mCF_R
+c_block_202_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,28,datasets/c/block/mCF_R/c_block_202_mCF_R
+c_block_224_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,57,datasets/c/block/mCF_R/c_block_224_mCF_R
+c_block_231_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,74,datasets/c/block/mCF_R/c_block_231_mCF_R
+c_block_238_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,76,datasets/c/block/mCF_R/c_block_238_mCF_R
+c_block_240_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,60,datasets/c/block/mCF_R/c_block_240_mCF_R
+c_block_250_mCF_R,c,block,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,101,datasets/c/block/mCF_R/c_block_250_mCF_R
+c_block_025_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mCW_A/c_block_025_mCW_A
+c_block_032_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mCW_A/c_block_032_mCW_A
+c_block_033_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mCW_A/c_block_033_mCW_A
+c_block_044_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mCW_A/c_block_044_mCW_A
+c_block_046_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mCW_A/c_block_046_mCW_A
+c_block_049_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mCW_A/c_block_049_mCW_A
+c_block_053_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mCW_A/c_block_053_mCW_A
+c_block_075_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mCW_A/c_block_075_mCW_A
+c_block_078_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mCW_A/c_block_078_mCW_A
+c_block_079_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mCW_A/c_block_079_mCW_A
+c_block_082_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mCW_A/c_block_082_mCW_A
+c_block_143_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mCW_A/c_block_143_mCW_A
+c_block_173_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mCW_A/c_block_173_mCW_A
+c_block_184_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mCW_A/c_block_184_mCW_A
+c_block_202_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mCW_A/c_block_202_mCW_A
+c_block_224_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mCW_A/c_block_224_mCW_A
+c_block_231_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mCW_A/c_block_231_mCW_A
+c_block_238_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mCW_A/c_block_238_mCW_A
+c_block_240_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mCW_A/c_block_240_mCW_A
+c_block_250_mCW_A,c,block,5,mCW_A,1,whitespace added,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mCW_A/c_block_250_mCW_A
+c_block_025_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mCW_R/c_block_025_mCW_R
+c_block_032_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mCW_R/c_block_032_mCW_R
+c_block_033_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mCW_R/c_block_033_mCW_R
+c_block_044_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mCW_R/c_block_044_mCW_R
+c_block_046_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mCW_R/c_block_046_mCW_R
+c_block_049_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mCW_R/c_block_049_mCW_R
+c_block_053_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mCW_R/c_block_053_mCW_R
+c_block_075_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mCW_R/c_block_075_mCW_R
+c_block_078_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mCW_R/c_block_078_mCW_R
+c_block_079_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mCW_R/c_block_079_mCW_R
+c_block_082_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mCW_R/c_block_082_mCW_R
+c_block_143_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mCW_R/c_block_143_mCW_R
+c_block_173_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mCW_R/c_block_173_mCW_R
+c_block_184_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mCW_R/c_block_184_mCW_R
+c_block_202_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mCW_R/c_block_202_mCW_R
+c_block_224_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mCW_R/c_block_224_mCW_R
+c_block_231_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mCW_R/c_block_231_mCW_R
+c_block_238_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mCW_R/c_block_238_mCW_R
+c_block_240_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mCW_R/c_block_240_mCW_R
+c_block_250_mCW_R,c,block,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mCW_R/c_block_250_mCW_R
+c_block_025_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mSRI/c_block_025_mSRI
+c_block_032_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mSRI/c_block_032_mSRI
+c_block_033_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mSRI/c_block_033_mSRI
+c_block_044_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mSRI/c_block_044_mSRI
+c_block_046_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mSRI/c_block_046_mSRI
+c_block_049_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mSRI/c_block_049_mSRI
+c_block_053_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mSRI/c_block_053_mSRI
+c_block_075_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mSRI/c_block_075_mSRI
+c_block_078_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mSRI/c_block_078_mSRI
+c_block_079_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mSRI/c_block_079_mSRI
+c_block_082_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mSRI/c_block_082_mSRI
+c_block_143_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mSRI/c_block_143_mSRI
+c_block_173_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mSRI/c_block_173_mSRI
+c_block_184_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mSRI/c_block_184_mSRI
+c_block_202_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mSRI/c_block_202_mSRI
+c_block_224_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mSRI/c_block_224_mSRI
+c_block_231_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mSRI/c_block_231_mSRI
+c_block_238_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mSRI/c_block_238_mSRI
+c_block_240_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mSRI/c_block_240_mSRI
+c_block_250_mSRI,c,block,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mSRI/c_block_250_mSRI
+c_block_025_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mARI/c_block_025_mARI
+c_block_032_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mARI/c_block_032_mARI
+c_block_033_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mARI/c_block_033_mARI
+c_block_044_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mARI/c_block_044_mARI
+c_block_046_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mARI/c_block_046_mARI
+c_block_049_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mARI/c_block_049_mARI
+c_block_053_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mARI/c_block_053_mARI
+c_block_075_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mARI/c_block_075_mARI
+c_block_078_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mARI/c_block_078_mARI
+c_block_079_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mARI/c_block_079_mARI
+c_block_082_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mARI/c_block_082_mARI
+c_block_143_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mARI/c_block_143_mARI
+c_block_173_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mARI/c_block_173_mARI
+c_block_184_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mARI/c_block_184_mARI
+c_block_202_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mARI/c_block_202_mARI
+c_block_224_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mARI/c_block_224_mARI
+c_block_231_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mARI/c_block_231_mARI
+c_block_238_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mARI/c_block_238_mARI
+c_block_240_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mARI/c_block_240_mARI
+c_block_250_mARI,c,block,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mARI/c_block_250_mARI
+c_block_025_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mRL_N/c_block_025_mRL_N
+c_block_032_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mRL_N/c_block_032_mRL_N
+c_block_033_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mRL_N/c_block_033_mRL_N
+c_block_044_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mRL_N/c_block_044_mRL_N
+c_block_046_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mRL_N/c_block_046_mRL_N
+c_block_049_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mRL_N/c_block_049_mRL_N
+c_block_053_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mRL_N/c_block_053_mRL_N
+c_block_075_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mRL_N/c_block_075_mRL_N
+c_block_078_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mRL_N/c_block_078_mRL_N
+c_block_079_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mRL_N/c_block_079_mRL_N
+c_block_082_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mRL_N/c_block_082_mRL_N
+c_block_143_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mRL_N/c_block_143_mRL_N
+c_block_173_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mRL_N/c_block_173_mRL_N
+c_block_184_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mRL_N/c_block_184_mRL_N
+c_block_202_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mRL_N/c_block_202_mRL_N
+c_block_224_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mRL_N/c_block_224_mRL_N
+c_block_231_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mRL_N/c_block_231_mRL_N
+c_block_238_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mRL_N/c_block_238_mRL_N
+c_block_240_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mRL_N/c_block_240_mRL_N
+c_block_250_mRL_N,c,block,9,mRL_N,2,number literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mRL_N/c_block_250_mRL_N
+c_block_025_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:25,112,112,datasets/c/block/mRL_S/c_block_025_mRL_S
+c_block_032_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:32,93,93,datasets/c/block/mRL_S/c_block_032_mRL_S
+c_block_033_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:33,43,43,datasets/c/block/mRL_S/c_block_033_mRL_S
+c_block_044_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:44,42,42,datasets/c/block/mRL_S/c_block_044_mRL_S
+c_block_046_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:46,87,87,datasets/c/block/mRL_S/c_block_046_mRL_S
+c_block_049_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:49,41,41,datasets/c/block/mRL_S/c_block_049_mRL_S
+c_block_053_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:53,72,72,datasets/c/block/mRL_S/c_block_053_mRL_S
+c_block_075_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:75,38,38,datasets/c/block/mRL_S/c_block_075_mRL_S
+c_block_078_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:78,76,76,datasets/c/block/mRL_S/c_block_078_mRL_S
+c_block_079_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:79,106,106,datasets/c/block/mRL_S/c_block_079_mRL_S
+c_block_082_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:82,63,63,datasets/c/block/mRL_S/c_block_082_mRL_S
+c_block_143_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:143,112,112,datasets/c/block/mRL_S/c_block_143_mRL_S
+c_block_173_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:173,47,47,datasets/c/block/mRL_S/c_block_173_mRL_S
+c_block_184_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:184,45,45,datasets/c/block/mRL_S/c_block_184_mRL_S
+c_block_202_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:202,29,29,datasets/c/block/mRL_S/c_block_202_mRL_S
+c_block_224_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:224,58,58,datasets/c/block/mRL_S/c_block_224_mRL_S
+c_block_231_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:231,75,75,datasets/c/block/mRL_S/c_block_231_mRL_S
+c_block_238_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:238,77,77,datasets/c/block/mRL_S/c_block_238_mRL_S
+c_block_240_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:240,61,61,datasets/c/block/mRL_S/c_block_240_mRL_S
+c_block_250_mRL_S,c,block,10,mRL_S,2,string literal changed,MutationInjectionFramework:CBlocks_250x10:fragment:250,102,102,datasets/c/block/mRL_S/c_block_250_mRL_S
+c_function_025_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mCC_BT/c_function_025_mCC_BT
+c_function_032_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mCC_BT/c_function_032_mCC_BT
+c_function_033_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mCC_BT/c_function_033_mCC_BT
+c_function_044_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mCC_BT/c_function_044_mCC_BT
+c_function_046_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mCC_BT/c_function_046_mCC_BT
+c_function_049_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mCC_BT/c_function_049_mCC_BT
+c_function_053_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mCC_BT/c_function_053_mCC_BT
+c_function_075_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mCC_BT/c_function_075_mCC_BT
+c_function_078_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mCC_BT/c_function_078_mCC_BT
+c_function_079_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mCC_BT/c_function_079_mCC_BT
+c_function_082_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mCC_BT/c_function_082_mCC_BT
+c_function_143_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mCC_BT/c_function_143_mCC_BT
+c_function_173_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mCC_BT/c_function_173_mCC_BT
+c_function_184_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mCC_BT/c_function_184_mCC_BT
+c_function_202_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mCC_BT/c_function_202_mCC_BT
+c_function_224_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mCC_BT/c_function_224_mCC_BT
+c_function_231_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mCC_BT/c_function_231_mCC_BT
+c_function_238_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mCC_BT/c_function_238_mCC_BT
+c_function_240_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mCC_BT/c_function_240_mCC_BT
+c_function_250_mCC_BT,c,function,1,mCC_BT,1,comment added between tokens,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mCC_BT/c_function_250_mCC_BT
+c_function_025_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mCC_EOL/c_function_025_mCC_EOL
+c_function_032_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mCC_EOL/c_function_032_mCC_EOL
+c_function_033_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mCC_EOL/c_function_033_mCC_EOL
+c_function_044_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mCC_EOL/c_function_044_mCC_EOL
+c_function_046_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mCC_EOL/c_function_046_mCC_EOL
+c_function_049_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mCC_EOL/c_function_049_mCC_EOL
+c_function_053_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mCC_EOL/c_function_053_mCC_EOL
+c_function_075_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mCC_EOL/c_function_075_mCC_EOL
+c_function_078_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mCC_EOL/c_function_078_mCC_EOL
+c_function_079_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mCC_EOL/c_function_079_mCC_EOL
+c_function_082_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mCC_EOL/c_function_082_mCC_EOL
+c_function_143_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mCC_EOL/c_function_143_mCC_EOL
+c_function_173_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mCC_EOL/c_function_173_mCC_EOL
+c_function_184_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mCC_EOL/c_function_184_mCC_EOL
+c_function_202_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mCC_EOL/c_function_202_mCC_EOL
+c_function_224_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mCC_EOL/c_function_224_mCC_EOL
+c_function_231_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mCC_EOL/c_function_231_mCC_EOL
+c_function_238_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mCC_EOL/c_function_238_mCC_EOL
+c_function_240_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mCC_EOL/c_function_240_mCC_EOL
+c_function_250_mCC_EOL,c,function,2,mCC_EOL,1,comment added at end of line,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mCC_EOL/c_function_250_mCC_EOL
+c_function_025_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,149,datasets/c/function/mCF_A/c_function_025_mCF_A
+c_function_032_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,46,datasets/c/function/mCF_A/c_function_032_mCF_A
+c_function_033_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,46,datasets/c/function/mCF_A/c_function_033_mCF_A
+c_function_044_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,73,datasets/c/function/mCF_A/c_function_044_mCF_A
+c_function_046_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,73,datasets/c/function/mCF_A/c_function_046_mCF_A
+c_function_049_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,95,datasets/c/function/mCF_A/c_function_049_mCF_A
+c_function_053_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,145,datasets/c/function/mCF_A/c_function_053_mCF_A
+c_function_075_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,105,datasets/c/function/mCF_A/c_function_075_mCF_A
+c_function_078_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,187,datasets/c/function/mCF_A/c_function_078_mCF_A
+c_function_079_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,103,datasets/c/function/mCF_A/c_function_079_mCF_A
+c_function_082_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,132,datasets/c/function/mCF_A/c_function_082_mCF_A
+c_function_143_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,39,datasets/c/function/mCF_A/c_function_143_mCF_A
+c_function_173_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,81,datasets/c/function/mCF_A/c_function_173_mCF_A
+c_function_184_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,44,datasets/c/function/mCF_A/c_function_184_mCF_A
+c_function_202_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,47,datasets/c/function/mCF_A/c_function_202_mCF_A
+c_function_224_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,54,datasets/c/function/mCF_A/c_function_224_mCF_A
+c_function_231_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,143,datasets/c/function/mCF_A/c_function_231_mCF_A
+c_function_238_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,152,datasets/c/function/mCF_A/c_function_238_mCF_A
+c_function_240_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,32,datasets/c/function/mCF_A/c_function_240_mCF_A
+c_function_250_mCF_A,c,function,3,mCF_A,1,formatting newline added,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,84,datasets/c/function/mCF_A/c_function_250_mCF_A
+c_function_025_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,147,datasets/c/function/mCF_R/c_function_025_mCF_R
+c_function_032_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,44,datasets/c/function/mCF_R/c_function_032_mCF_R
+c_function_033_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,44,datasets/c/function/mCF_R/c_function_033_mCF_R
+c_function_044_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,71,datasets/c/function/mCF_R/c_function_044_mCF_R
+c_function_046_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,71,datasets/c/function/mCF_R/c_function_046_mCF_R
+c_function_049_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,93,datasets/c/function/mCF_R/c_function_049_mCF_R
+c_function_053_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,143,datasets/c/function/mCF_R/c_function_053_mCF_R
+c_function_075_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,103,datasets/c/function/mCF_R/c_function_075_mCF_R
+c_function_078_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,185,datasets/c/function/mCF_R/c_function_078_mCF_R
+c_function_079_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,101,datasets/c/function/mCF_R/c_function_079_mCF_R
+c_function_082_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,130,datasets/c/function/mCF_R/c_function_082_mCF_R
+c_function_143_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,37,datasets/c/function/mCF_R/c_function_143_mCF_R
+c_function_173_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,79,datasets/c/function/mCF_R/c_function_173_mCF_R
+c_function_184_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,42,datasets/c/function/mCF_R/c_function_184_mCF_R
+c_function_202_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,45,datasets/c/function/mCF_R/c_function_202_mCF_R
+c_function_224_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,52,datasets/c/function/mCF_R/c_function_224_mCF_R
+c_function_231_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,141,datasets/c/function/mCF_R/c_function_231_mCF_R
+c_function_238_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,150,datasets/c/function/mCF_R/c_function_238_mCF_R
+c_function_240_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,30,datasets/c/function/mCF_R/c_function_240_mCF_R
+c_function_250_mCF_R,c,function,4,mCF_R,1,formatting newline removed,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,82,datasets/c/function/mCF_R/c_function_250_mCF_R
+c_function_025_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mCW_A/c_function_025_mCW_A
+c_function_032_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mCW_A/c_function_032_mCW_A
+c_function_033_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mCW_A/c_function_033_mCW_A
+c_function_044_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mCW_A/c_function_044_mCW_A
+c_function_046_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mCW_A/c_function_046_mCW_A
+c_function_049_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mCW_A/c_function_049_mCW_A
+c_function_053_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mCW_A/c_function_053_mCW_A
+c_function_075_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mCW_A/c_function_075_mCW_A
+c_function_078_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mCW_A/c_function_078_mCW_A
+c_function_079_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mCW_A/c_function_079_mCW_A
+c_function_082_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mCW_A/c_function_082_mCW_A
+c_function_143_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mCW_A/c_function_143_mCW_A
+c_function_173_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mCW_A/c_function_173_mCW_A
+c_function_184_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mCW_A/c_function_184_mCW_A
+c_function_202_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mCW_A/c_function_202_mCW_A
+c_function_224_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mCW_A/c_function_224_mCW_A
+c_function_231_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mCW_A/c_function_231_mCW_A
+c_function_238_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mCW_A/c_function_238_mCW_A
+c_function_240_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mCW_A/c_function_240_mCW_A
+c_function_250_mCW_A,c,function,5,mCW_A,1,whitespace added,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mCW_A/c_function_250_mCW_A
+c_function_025_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mCW_R/c_function_025_mCW_R
+c_function_032_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mCW_R/c_function_032_mCW_R
+c_function_033_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mCW_R/c_function_033_mCW_R
+c_function_044_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mCW_R/c_function_044_mCW_R
+c_function_046_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mCW_R/c_function_046_mCW_R
+c_function_049_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mCW_R/c_function_049_mCW_R
+c_function_053_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mCW_R/c_function_053_mCW_R
+c_function_075_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mCW_R/c_function_075_mCW_R
+c_function_078_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mCW_R/c_function_078_mCW_R
+c_function_079_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mCW_R/c_function_079_mCW_R
+c_function_082_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mCW_R/c_function_082_mCW_R
+c_function_143_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mCW_R/c_function_143_mCW_R
+c_function_173_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mCW_R/c_function_173_mCW_R
+c_function_184_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mCW_R/c_function_184_mCW_R
+c_function_202_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mCW_R/c_function_202_mCW_R
+c_function_224_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mCW_R/c_function_224_mCW_R
+c_function_231_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mCW_R/c_function_231_mCW_R
+c_function_238_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mCW_R/c_function_238_mCW_R
+c_function_240_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mCW_R/c_function_240_mCW_R
+c_function_250_mCW_R,c,function,6,mCW_R,1,whitespace removed,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mCW_R/c_function_250_mCW_R
+c_function_025_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mSRI/c_function_025_mSRI
+c_function_032_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mSRI/c_function_032_mSRI
+c_function_033_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mSRI/c_function_033_mSRI
+c_function_044_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mSRI/c_function_044_mSRI
+c_function_046_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mSRI/c_function_046_mSRI
+c_function_049_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mSRI/c_function_049_mSRI
+c_function_053_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mSRI/c_function_053_mSRI
+c_function_075_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mSRI/c_function_075_mSRI
+c_function_078_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mSRI/c_function_078_mSRI
+c_function_079_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mSRI/c_function_079_mSRI
+c_function_082_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mSRI/c_function_082_mSRI
+c_function_143_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mSRI/c_function_143_mSRI
+c_function_173_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mSRI/c_function_173_mSRI
+c_function_184_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mSRI/c_function_184_mSRI
+c_function_202_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mSRI/c_function_202_mSRI
+c_function_224_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mSRI/c_function_224_mSRI
+c_function_231_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mSRI/c_function_231_mSRI
+c_function_238_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mSRI/c_function_238_mSRI
+c_function_240_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mSRI/c_function_240_mSRI
+c_function_250_mSRI,c,function,7,mSRI,2,systematic identifier rename,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mSRI/c_function_250_mSRI
+c_function_025_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mARI/c_function_025_mARI
+c_function_032_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mARI/c_function_032_mARI
+c_function_033_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mARI/c_function_033_mARI
+c_function_044_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mARI/c_function_044_mARI
+c_function_046_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mARI/c_function_046_mARI
+c_function_049_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mARI/c_function_049_mARI
+c_function_053_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mARI/c_function_053_mARI
+c_function_075_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mARI/c_function_075_mARI
+c_function_078_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mARI/c_function_078_mARI
+c_function_079_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mARI/c_function_079_mARI
+c_function_082_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mARI/c_function_082_mARI
+c_function_143_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mARI/c_function_143_mARI
+c_function_173_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mARI/c_function_173_mARI
+c_function_184_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mARI/c_function_184_mARI
+c_function_202_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mARI/c_function_202_mARI
+c_function_224_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mARI/c_function_224_mARI
+c_function_231_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mARI/c_function_231_mARI
+c_function_238_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mARI/c_function_238_mARI
+c_function_240_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mARI/c_function_240_mARI
+c_function_250_mARI,c,function,8,mARI,2,single identifier occurrence renamed,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mARI/c_function_250_mARI
+c_function_025_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mRL_N/c_function_025_mRL_N
+c_function_032_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mRL_N/c_function_032_mRL_N
+c_function_033_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mRL_N/c_function_033_mRL_N
+c_function_044_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mRL_N/c_function_044_mRL_N
+c_function_046_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mRL_N/c_function_046_mRL_N
+c_function_049_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mRL_N/c_function_049_mRL_N
+c_function_053_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mRL_N/c_function_053_mRL_N
+c_function_075_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mRL_N/c_function_075_mRL_N
+c_function_078_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mRL_N/c_function_078_mRL_N
+c_function_079_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mRL_N/c_function_079_mRL_N
+c_function_082_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mRL_N/c_function_082_mRL_N
+c_function_143_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mRL_N/c_function_143_mRL_N
+c_function_173_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mRL_N/c_function_173_mRL_N
+c_function_184_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mRL_N/c_function_184_mRL_N
+c_function_202_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mRL_N/c_function_202_mRL_N
+c_function_224_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mRL_N/c_function_224_mRL_N
+c_function_231_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mRL_N/c_function_231_mRL_N
+c_function_238_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mRL_N/c_function_238_mRL_N
+c_function_240_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mRL_N/c_function_240_mRL_N
+c_function_250_mRL_N,c,function,9,mRL_N,2,number literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mRL_N/c_function_250_mRL_N
+c_function_025_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:25,148,148,datasets/c/function/mRL_S/c_function_025_mRL_S
+c_function_032_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:32,45,45,datasets/c/function/mRL_S/c_function_032_mRL_S
+c_function_033_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:33,45,45,datasets/c/function/mRL_S/c_function_033_mRL_S
+c_function_044_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:44,72,72,datasets/c/function/mRL_S/c_function_044_mRL_S
+c_function_046_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:46,72,72,datasets/c/function/mRL_S/c_function_046_mRL_S
+c_function_049_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:49,94,94,datasets/c/function/mRL_S/c_function_049_mRL_S
+c_function_053_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:53,144,144,datasets/c/function/mRL_S/c_function_053_mRL_S
+c_function_075_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:75,104,104,datasets/c/function/mRL_S/c_function_075_mRL_S
+c_function_078_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:78,186,186,datasets/c/function/mRL_S/c_function_078_mRL_S
+c_function_079_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:79,102,102,datasets/c/function/mRL_S/c_function_079_mRL_S
+c_function_082_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:82,131,131,datasets/c/function/mRL_S/c_function_082_mRL_S
+c_function_143_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:143,38,38,datasets/c/function/mRL_S/c_function_143_mRL_S
+c_function_173_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:173,80,80,datasets/c/function/mRL_S/c_function_173_mRL_S
+c_function_184_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:184,43,43,datasets/c/function/mRL_S/c_function_184_mRL_S
+c_function_202_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:202,46,46,datasets/c/function/mRL_S/c_function_202_mRL_S
+c_function_224_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:224,53,53,datasets/c/function/mRL_S/c_function_224_mRL_S
+c_function_231_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:231,142,142,datasets/c/function/mRL_S/c_function_231_mRL_S
+c_function_238_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:238,151,151,datasets/c/function/mRL_S/c_function_238_mRL_S
+c_function_240_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:240,31,31,datasets/c/function/mRL_S/c_function_240_mRL_S
+c_function_250_mRL_S,c,function,10,mRL_S,2,string literal changed,MutationInjectionFramework:CFunctions_250x10:fragment:250,83,83,datasets/c/function/mRL_S/c_function_250_mRL_S
+python_block_001_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/util.py:440-471,33,34,datasets/python3/block/mCC_BT/python_block_001_mCC_BT
+python_block_001_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mCC_EOL/python_block_001_mCC_EOL
+python_block_001_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/util.py:440-471,33,34,datasets/python3/block/mCF_A/python_block_001_mCF_A
+python_block_001_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/util.py:440-471,33,32,datasets/python3/block/mCF_R/python_block_001_mCF_R
+python_block_001_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mCW_A/python_block_001_mCW_A
+python_block_001_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mCW_R/python_block_001_mCW_R
+python_block_001_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mSRI/python_block_001_mSRI
+python_block_001_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mARI/python_block_001_mARI
+python_block_001_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mRL_N/python_block_001_mRL_N
+python_block_001_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/distutils/util.py:440-471,33,33,datasets/python3/block/mRL_S/python_block_001_mRL_S
+python_block_002_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/sre_parse.py:1005-1055,52,53,datasets/python3/block/mCC_BT/python_block_002_mCC_BT
+python_block_002_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mCC_EOL/python_block_002_mCC_EOL
+python_block_002_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/sre_parse.py:1005-1055,52,53,datasets/python3/block/mCF_A/python_block_002_mCF_A
+python_block_002_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/sre_parse.py:1005-1055,52,51,datasets/python3/block/mCF_R/python_block_002_mCF_R
+python_block_002_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mCW_A/python_block_002_mCW_A
+python_block_002_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mCW_R/python_block_002_mCW_R
+python_block_002_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mSRI/python_block_002_mSRI
+python_block_002_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mARI/python_block_002_mARI
+python_block_002_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mRL_N/python_block_002_mRL_N
+python_block_002_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/sre_parse.py:1005-1055,52,52,datasets/python3/block/mRL_S/python_block_002_mRL_S
+python_block_003_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/urllib/request.py:1565-1580,17,18,datasets/python3/block/mCC_BT/python_block_003_mCC_BT
+python_block_003_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mCC_EOL/python_block_003_mCC_EOL
+python_block_003_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/urllib/request.py:1565-1580,17,18,datasets/python3/block/mCF_A/python_block_003_mCF_A
+python_block_003_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/urllib/request.py:1565-1580,17,16,datasets/python3/block/mCF_R/python_block_003_mCF_R
+python_block_003_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mCW_A/python_block_003_mCW_A
+python_block_003_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mCW_R/python_block_003_mCW_R
+python_block_003_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mSRI/python_block_003_mSRI
+python_block_003_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mARI/python_block_003_mARI
+python_block_003_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mRL_N/python_block_003_mRL_N
+python_block_003_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/urllib/request.py:1565-1580,17,17,datasets/python3/block/mRL_S/python_block_003_mRL_S
+python_block_004_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/argparse.py:1959-2013,56,57,datasets/python3/block/mCC_BT/python_block_004_mCC_BT
+python_block_004_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mCC_EOL/python_block_004_mCC_EOL
+python_block_004_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/argparse.py:1959-2013,56,57,datasets/python3/block/mCF_A/python_block_004_mCF_A
+python_block_004_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/argparse.py:1959-2013,56,55,datasets/python3/block/mCF_R/python_block_004_mCF_R
+python_block_004_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mCW_A/python_block_004_mCW_A
+python_block_004_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mCW_R/python_block_004_mCW_R
+python_block_004_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mSRI/python_block_004_mSRI
+python_block_004_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mARI/python_block_004_mARI
+python_block_004_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mRL_N/python_block_004_mRL_N
+python_block_004_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/argparse.py:1959-2013,56,56,datasets/python3/block/mRL_S/python_block_004_mRL_S
+python_block_005_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/asyncio/base_events.py:1032-1087,57,58,datasets/python3/block/mCC_BT/python_block_005_mCC_BT
+python_block_005_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mCC_EOL/python_block_005_mCC_EOL
+python_block_005_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/asyncio/base_events.py:1032-1087,57,58,datasets/python3/block/mCF_A/python_block_005_mCF_A
+python_block_005_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/asyncio/base_events.py:1032-1087,57,56,datasets/python3/block/mCF_R/python_block_005_mCF_R
+python_block_005_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mCW_A/python_block_005_mCW_A
+python_block_005_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mCW_R/python_block_005_mCW_R
+python_block_005_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mSRI/python_block_005_mSRI
+python_block_005_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mARI/python_block_005_mARI
+python_block_005_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mRL_N/python_block_005_mRL_N
+python_block_005_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/asyncio/base_events.py:1032-1087,57,57,datasets/python3/block/mRL_S/python_block_005_mRL_S
+python_block_006_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/_msvccompiler.py:467-499,34,35,datasets/python3/block/mCC_BT/python_block_006_mCC_BT
+python_block_006_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mCC_EOL/python_block_006_mCC_EOL
+python_block_006_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/_msvccompiler.py:467-499,34,35,datasets/python3/block/mCF_A/python_block_006_mCF_A
+python_block_006_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/_msvccompiler.py:467-499,34,33,datasets/python3/block/mCF_R/python_block_006_mCF_R
+python_block_006_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mCW_A/python_block_006_mCW_A
+python_block_006_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mCW_R/python_block_006_mCW_R
+python_block_006_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mSRI/python_block_006_mSRI
+python_block_006_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mARI/python_block_006_mARI
+python_block_006_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mRL_N/python_block_006_mRL_N
+python_block_006_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/distutils/_msvccompiler.py:467-499,34,34,datasets/python3/block/mRL_S/python_block_006_mRL_S
+python_block_007_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/string.py:178-218,42,43,datasets/python3/block/mCC_BT/python_block_007_mCC_BT
+python_block_007_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mCC_EOL/python_block_007_mCC_EOL
+python_block_007_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/string.py:178-218,42,43,datasets/python3/block/mCF_A/python_block_007_mCF_A
+python_block_007_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/string.py:178-218,42,41,datasets/python3/block/mCF_R/python_block_007_mCF_R
+python_block_007_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mCW_A/python_block_007_mCW_A
+python_block_007_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mCW_R/python_block_007_mCW_R
+python_block_007_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mSRI/python_block_007_mSRI
+python_block_007_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mARI/python_block_007_mARI
+python_block_007_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mRL_N/python_block_007_mRL_N
+python_block_007_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/string.py:178-218,42,42,datasets/python3/block/mRL_S/python_block_007_mRL_S
+python_block_008_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/unixccompiler.py:301-326,27,28,datasets/python3/block/mCC_BT/python_block_008_mCC_BT
+python_block_008_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mCC_EOL/python_block_008_mCC_EOL
+python_block_008_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/unixccompiler.py:301-326,27,28,datasets/python3/block/mCF_A/python_block_008_mCF_A
+python_block_008_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/unixccompiler.py:301-326,27,26,datasets/python3/block/mCF_R/python_block_008_mCF_R
+python_block_008_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mCW_A/python_block_008_mCW_A
+python_block_008_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mCW_R/python_block_008_mCW_R
+python_block_008_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mSRI/python_block_008_mSRI
+python_block_008_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mARI/python_block_008_mARI
+python_block_008_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mRL_N/python_block_008_mRL_N
+python_block_008_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/distutils/unixccompiler.py:301-326,27,27,datasets/python3/block/mRL_S/python_block_008_mRL_S
+python_block_009_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/zipfile.py:1994-2010,18,19,datasets/python3/block/mCC_BT/python_block_009_mCC_BT
+python_block_009_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mCC_EOL/python_block_009_mCC_EOL
+python_block_009_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/zipfile.py:1994-2010,18,19,datasets/python3/block/mCF_A/python_block_009_mCF_A
+python_block_009_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/zipfile.py:1994-2010,18,17,datasets/python3/block/mCF_R/python_block_009_mCF_R
+python_block_009_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mCW_A/python_block_009_mCW_A
+python_block_009_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mCW_R/python_block_009_mCW_R
+python_block_009_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mSRI/python_block_009_mSRI
+python_block_009_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mARI/python_block_009_mARI
+python_block_009_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mRL_N/python_block_009_mRL_N
+python_block_009_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/zipfile.py:1994-2010,18,18,datasets/python3/block/mRL_S/python_block_009_mRL_S
+python_block_010_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/email/_header_value_parser.py:1489-1515,28,29,datasets/python3/block/mCC_BT/python_block_010_mCC_BT
+python_block_010_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mCC_EOL/python_block_010_mCC_EOL
+python_block_010_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/email/_header_value_parser.py:1489-1515,28,29,datasets/python3/block/mCF_A/python_block_010_mCF_A
+python_block_010_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/email/_header_value_parser.py:1489-1515,28,27,datasets/python3/block/mCF_R/python_block_010_mCF_R
+python_block_010_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mCW_A/python_block_010_mCW_A
+python_block_010_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mCW_R/python_block_010_mCW_R
+python_block_010_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mSRI/python_block_010_mSRI
+python_block_010_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mARI/python_block_010_mARI
+python_block_010_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mRL_N/python_block_010_mRL_N
+python_block_010_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/email/_header_value_parser.py:1489-1515,28,28,datasets/python3/block/mRL_S/python_block_010_mRL_S
+python_block_011_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/netrc.py:42-115,75,76,datasets/python3/block/mCC_BT/python_block_011_mCC_BT
+python_block_011_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mCC_EOL/python_block_011_mCC_EOL
+python_block_011_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/netrc.py:42-115,75,76,datasets/python3/block/mCF_A/python_block_011_mCF_A
+python_block_011_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/netrc.py:42-115,75,74,datasets/python3/block/mCF_R/python_block_011_mCF_R
+python_block_011_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mCW_A/python_block_011_mCW_A
+python_block_011_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mCW_R/python_block_011_mCW_R
+python_block_011_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mSRI/python_block_011_mSRI
+python_block_011_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mARI/python_block_011_mARI
+python_block_011_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mRL_N/python_block_011_mRL_N
+python_block_011_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/netrc.py:42-115,75,75,datasets/python3/block/mRL_S/python_block_011_mRL_S
+python_block_012_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/cgitb.py:207-243,38,39,datasets/python3/block/mCC_BT/python_block_012_mCC_BT
+python_block_012_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mCC_EOL/python_block_012_mCC_EOL
+python_block_012_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/cgitb.py:207-243,38,39,datasets/python3/block/mCF_A/python_block_012_mCF_A
+python_block_012_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/cgitb.py:207-243,38,37,datasets/python3/block/mCF_R/python_block_012_mCF_R
+python_block_012_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mCW_A/python_block_012_mCW_A
+python_block_012_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mCW_R/python_block_012_mCW_R
+python_block_012_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mSRI/python_block_012_mSRI
+python_block_012_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mARI/python_block_012_mARI
+python_block_012_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mRL_N/python_block_012_mRL_N
+python_block_012_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/cgitb.py:207-243,38,38,datasets/python3/block/mRL_S/python_block_012_mRL_S
+python_block_013_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/turtledemo/clock.py:102-116,16,17,datasets/python3/block/mCC_BT/python_block_013_mCC_BT
+python_block_013_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/turtledemo/clock.py:102-116,16,16,datasets/python3/block/mCC_EOL/python_block_013_mCC_EOL
+python_block_013_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/turtledemo/clock.py:102-116,16,17,datasets/python3/block/mCF_A/python_block_013_mCF_A
+python_block_013_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/turtledemo/clock.py:102-116,16,15,datasets/python3/block/mCF_R/python_block_013_mCF_R
+python_block_013_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/turtledemo/clock.py:102-116,16,16,datasets/python3/block/mCW_A/python_block_013_mCW_A
+python_block_013_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/turtledemo/clock.py:102-116,16,15,datasets/python3/block/mCW_R/python_block_013_mCW_R
+python_block_013_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/turtledemo/clock.py:102-116,16,16,datasets/python3/block/mSRI/python_block_013_mSRI
+python_block_013_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/turtledemo/clock.py:102-116,16,16,datasets/python3/block/mARI/python_block_013_mARI
+python_block_013_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/turtledemo/clock.py:102-116,16,16,datasets/python3/block/mRL_N/python_block_013_mRL_N
+python_block_013_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/turtledemo/clock.py:102-116,16,16,datasets/python3/block/mRL_S/python_block_013_mRL_S
+python_block_014_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/command/register.py:155-187,34,35,datasets/python3/block/mCC_BT/python_block_014_mCC_BT
+python_block_014_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mCC_EOL/python_block_014_mCC_EOL
+python_block_014_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/command/register.py:155-187,34,35,datasets/python3/block/mCF_A/python_block_014_mCF_A
+python_block_014_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/command/register.py:155-187,34,33,datasets/python3/block/mCF_R/python_block_014_mCF_R
+python_block_014_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mCW_A/python_block_014_mCW_A
+python_block_014_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mCW_R/python_block_014_mCW_R
+python_block_014_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mSRI/python_block_014_mSRI
+python_block_014_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mARI/python_block_014_mARI
+python_block_014_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mRL_N/python_block_014_mRL_N
+python_block_014_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/distutils/command/register.py:155-187,34,34,datasets/python3/block/mRL_S/python_block_014_mRL_S
+python_block_015_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/cgitb.py:119-171,54,55,datasets/python3/block/mCC_BT/python_block_015_mCC_BT
+python_block_015_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mCC_EOL/python_block_015_mCC_EOL
+python_block_015_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/cgitb.py:119-171,54,55,datasets/python3/block/mCF_A/python_block_015_mCF_A
+python_block_015_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/cgitb.py:119-171,54,53,datasets/python3/block/mCF_R/python_block_015_mCF_R
+python_block_015_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mCW_A/python_block_015_mCW_A
+python_block_015_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mCW_R/python_block_015_mCW_R
+python_block_015_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mSRI/python_block_015_mSRI
+python_block_015_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mARI/python_block_015_mARI
+python_block_015_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mRL_N/python_block_015_mRL_N
+python_block_015_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/cgitb.py:119-171,54,54,datasets/python3/block/mRL_S/python_block_015_mRL_S
+python_block_016_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/command/check.py:10-29,21,22,datasets/python3/block/mCC_BT/python_block_016_mCC_BT
+python_block_016_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mCC_EOL/python_block_016_mCC_EOL
+python_block_016_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/command/check.py:10-29,21,22,datasets/python3/block/mCF_A/python_block_016_mCF_A
+python_block_016_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/command/check.py:10-29,21,20,datasets/python3/block/mCF_R/python_block_016_mCF_R
+python_block_016_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mCW_A/python_block_016_mCW_A
+python_block_016_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mCW_R/python_block_016_mCW_R
+python_block_016_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mSRI/python_block_016_mSRI
+python_block_016_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mARI/python_block_016_mARI
+python_block_016_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mRL_N/python_block_016_mRL_N
+python_block_016_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/distutils/command/check.py:10-29,21,21,datasets/python3/block/mRL_S/python_block_016_mRL_S
+python_block_017_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/tokenize.py:446-604,160,161,datasets/python3/block/mCC_BT/python_block_017_mCC_BT
+python_block_017_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mCC_EOL/python_block_017_mCC_EOL
+python_block_017_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/tokenize.py:446-604,160,161,datasets/python3/block/mCF_A/python_block_017_mCF_A
+python_block_017_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/tokenize.py:446-604,160,159,datasets/python3/block/mCF_R/python_block_017_mCF_R
+python_block_017_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mCW_A/python_block_017_mCW_A
+python_block_017_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mCW_R/python_block_017_mCW_R
+python_block_017_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mSRI/python_block_017_mSRI
+python_block_017_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mARI/python_block_017_mARI
+python_block_017_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mRL_N/python_block_017_mRL_N
+python_block_017_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/tokenize.py:446-604,160,160,datasets/python3/block/mRL_S/python_block_017_mRL_S
+python_block_018_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/sysconfig.py:314-377,65,66,datasets/python3/block/mCC_BT/python_block_018_mCC_BT
+python_block_018_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mCC_EOL/python_block_018_mCC_EOL
+python_block_018_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/sysconfig.py:314-377,65,66,datasets/python3/block/mCF_A/python_block_018_mCF_A
+python_block_018_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/sysconfig.py:314-377,65,64,datasets/python3/block/mCF_R/python_block_018_mCF_R
+python_block_018_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mCW_A/python_block_018_mCW_A
+python_block_018_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mCW_R/python_block_018_mCW_R
+python_block_018_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mSRI/python_block_018_mSRI
+python_block_018_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mARI/python_block_018_mARI
+python_block_018_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mRL_N/python_block_018_mRL_N
+python_block_018_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/sysconfig.py:314-377,65,65,datasets/python3/block/mRL_S/python_block_018_mRL_S
+python_block_019_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/configparser.py:487-515,30,31,datasets/python3/block/mCC_BT/python_block_019_mCC_BT
+python_block_019_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mCC_EOL/python_block_019_mCC_EOL
+python_block_019_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/configparser.py:487-515,30,31,datasets/python3/block/mCF_A/python_block_019_mCF_A
+python_block_019_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/configparser.py:487-515,30,29,datasets/python3/block/mCF_R/python_block_019_mCF_R
+python_block_019_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mCW_A/python_block_019_mCW_A
+python_block_019_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mCW_R/python_block_019_mCW_R
+python_block_019_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mSRI/python_block_019_mSRI
+python_block_019_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mARI/python_block_019_mARI
+python_block_019_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mRL_N/python_block_019_mRL_N
+python_block_019_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/configparser.py:487-515,30,30,datasets/python3/block/mRL_S/python_block_019_mRL_S
+python_block_020_mCC_BT,python3,block,1,mCC_BT,1,comment added between tokens,cpython:Lib/email/_header_value_parser.py:2951-3003,54,55,datasets/python3/block/mCC_BT/python_block_020_mCC_BT
+python_block_020_mCC_EOL,python3,block,2,mCC_EOL,1,comment added at end of line,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mCC_EOL/python_block_020_mCC_EOL
+python_block_020_mCF_A,python3,block,3,mCF_A,1,formatting newline added,cpython:Lib/email/_header_value_parser.py:2951-3003,54,55,datasets/python3/block/mCF_A/python_block_020_mCF_A
+python_block_020_mCF_R,python3,block,4,mCF_R,1,formatting newline removed,cpython:Lib/email/_header_value_parser.py:2951-3003,54,53,datasets/python3/block/mCF_R/python_block_020_mCF_R
+python_block_020_mCW_A,python3,block,5,mCW_A,1,whitespace added,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mCW_A/python_block_020_mCW_A
+python_block_020_mCW_R,python3,block,6,mCW_R,1,whitespace removed,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mCW_R/python_block_020_mCW_R
+python_block_020_mSRI,python3,block,7,mSRI,2,systematic identifier rename,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mSRI/python_block_020_mSRI
+python_block_020_mARI,python3,block,8,mARI,2,single identifier occurrence renamed,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mARI/python_block_020_mARI
+python_block_020_mRL_N,python3,block,9,mRL_N,2,number literal changed,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mRL_N/python_block_020_mRL_N
+python_block_020_mRL_S,python3,block,10,mRL_S,2,string literal changed,cpython:Lib/email/_header_value_parser.py:2951-3003,54,54,datasets/python3/block/mRL_S/python_block_020_mRL_S
+python_function_001_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/doctest.py:1086-1136,51,52,datasets/python3/function/mCC_BT/python_function_001_mCC_BT
+python_function_001_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mCC_EOL/python_function_001_mCC_EOL
+python_function_001_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/doctest.py:1086-1136,51,52,datasets/python3/function/mCF_A/python_function_001_mCF_A
+python_function_001_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/doctest.py:1086-1136,51,50,datasets/python3/function/mCF_R/python_function_001_mCF_R
+python_function_001_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mCW_A/python_function_001_mCW_A
+python_function_001_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mCW_R/python_function_001_mCW_R
+python_function_001_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mSRI/python_function_001_mSRI
+python_function_001_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mARI/python_function_001_mARI
+python_function_001_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mRL_N/python_function_001_mRL_N
+python_function_001_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/doctest.py:1086-1136,51,51,datasets/python3/function/mRL_S/python_function_001_mRL_S
+python_function_002_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/filelist.py:76-102,27,28,datasets/python3/function/mCC_BT/python_function_002_mCC_BT
+python_function_002_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mCC_EOL/python_function_002_mCC_EOL
+python_function_002_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/filelist.py:76-102,27,28,datasets/python3/function/mCF_A/python_function_002_mCF_A
+python_function_002_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/filelist.py:76-102,27,26,datasets/python3/function/mCF_R/python_function_002_mCF_R
+python_function_002_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mCW_A/python_function_002_mCW_A
+python_function_002_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mCW_R/python_function_002_mCW_R
+python_function_002_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mSRI/python_function_002_mSRI
+python_function_002_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mARI/python_function_002_mARI
+python_function_002_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mRL_N/python_function_002_mRL_N
+python_function_002_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/distutils/filelist.py:76-102,27,27,datasets/python3/function/mRL_S/python_function_002_mRL_S
+python_function_003_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/plistlib.py:515-614,100,101,datasets/python3/function/mCC_BT/python_function_003_mCC_BT
+python_function_003_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mCC_EOL/python_function_003_mCC_EOL
+python_function_003_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/plistlib.py:515-614,100,101,datasets/python3/function/mCF_A/python_function_003_mCF_A
+python_function_003_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/plistlib.py:515-614,100,99,datasets/python3/function/mCF_R/python_function_003_mCF_R
+python_function_003_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mCW_A/python_function_003_mCW_A
+python_function_003_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mCW_R/python_function_003_mCW_R
+python_function_003_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mSRI/python_function_003_mSRI
+python_function_003_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mARI/python_function_003_mARI
+python_function_003_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mRL_N/python_function_003_mRL_N
+python_function_003_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/plistlib.py:515-614,100,100,datasets/python3/function/mRL_S/python_function_003_mRL_S
+python_function_004_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/msvc9compiler.py:252-290,39,40,datasets/python3/function/mCC_BT/python_function_004_mCC_BT
+python_function_004_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mCC_EOL/python_function_004_mCC_EOL
+python_function_004_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/msvc9compiler.py:252-290,39,40,datasets/python3/function/mCF_A/python_function_004_mCF_A
+python_function_004_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/msvc9compiler.py:252-290,39,38,datasets/python3/function/mCF_R/python_function_004_mCF_R
+python_function_004_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mCW_A/python_function_004_mCW_A
+python_function_004_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mCW_R/python_function_004_mCW_R
+python_function_004_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mSRI/python_function_004_mSRI
+python_function_004_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mARI/python_function_004_mARI
+python_function_004_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mRL_N/python_function_004_mRL_N
+python_function_004_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/distutils/msvc9compiler.py:252-290,39,39,datasets/python3/function/mRL_S/python_function_004_mRL_S
+python_function_005_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/command/build_ext.py:562-614,53,54,datasets/python3/function/mCC_BT/python_function_005_mCC_BT
+python_function_005_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mCC_EOL/python_function_005_mCC_EOL
+python_function_005_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/command/build_ext.py:562-614,53,54,datasets/python3/function/mCF_A/python_function_005_mCF_A
+python_function_005_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/command/build_ext.py:562-614,53,52,datasets/python3/function/mCF_R/python_function_005_mCF_R
+python_function_005_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mCW_A/python_function_005_mCW_A
+python_function_005_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mCW_R/python_function_005_mCW_R
+python_function_005_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mSRI/python_function_005_mSRI
+python_function_005_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mARI/python_function_005_mARI
+python_function_005_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mRL_N/python_function_005_mRL_N
+python_function_005_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/distutils/command/build_ext.py:562-614,53,53,datasets/python3/function/mRL_S/python_function_005_mRL_S
+python_function_006_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/mailbox.py:272-290,19,20,datasets/python3/function/mCC_BT/python_function_006_mCC_BT
+python_function_006_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mCC_EOL/python_function_006_mCC_EOL
+python_function_006_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/mailbox.py:272-290,19,20,datasets/python3/function/mCF_A/python_function_006_mCF_A
+python_function_006_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/mailbox.py:272-290,19,18,datasets/python3/function/mCF_R/python_function_006_mCF_R
+python_function_006_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mCW_A/python_function_006_mCW_A
+python_function_006_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mCW_R/python_function_006_mCW_R
+python_function_006_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mSRI/python_function_006_mSRI
+python_function_006_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mARI/python_function_006_mARI
+python_function_006_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mRL_N/python_function_006_mRL_N
+python_function_006_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/mailbox.py:272-290,19,19,datasets/python3/function/mRL_S/python_function_006_mRL_S
+python_function_007_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/msvccompiler.py:453-529,77,78,datasets/python3/function/mCC_BT/python_function_007_mCC_BT
+python_function_007_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mCC_EOL/python_function_007_mCC_EOL
+python_function_007_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/msvccompiler.py:453-529,77,78,datasets/python3/function/mCF_A/python_function_007_mCF_A
+python_function_007_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/msvccompiler.py:453-529,77,76,datasets/python3/function/mCF_R/python_function_007_mCF_R
+python_function_007_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mCW_A/python_function_007_mCW_A
+python_function_007_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mCW_R/python_function_007_mCW_R
+python_function_007_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mSRI/python_function_007_mSRI
+python_function_007_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mARI/python_function_007_mARI
+python_function_007_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mRL_N/python_function_007_mRL_N
+python_function_007_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/distutils/msvccompiler.py:453-529,77,77,datasets/python3/function/mRL_S/python_function_007_mRL_S
+python_function_008_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/asyncio/unix_events.py:1388-1412,25,26,datasets/python3/function/mCC_BT/python_function_008_mCC_BT
+python_function_008_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mCC_EOL/python_function_008_mCC_EOL
+python_function_008_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/asyncio/unix_events.py:1388-1412,25,26,datasets/python3/function/mCF_A/python_function_008_mCF_A
+python_function_008_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/asyncio/unix_events.py:1388-1412,25,24,datasets/python3/function/mCF_R/python_function_008_mCF_R
+python_function_008_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mCW_A/python_function_008_mCW_A
+python_function_008_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mCW_R/python_function_008_mCW_R
+python_function_008_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mSRI/python_function_008_mSRI
+python_function_008_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mARI/python_function_008_mARI
+python_function_008_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mRL_N/python_function_008_mRL_N
+python_function_008_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/asyncio/unix_events.py:1388-1412,25,25,datasets/python3/function/mRL_S/python_function_008_mRL_S
+python_function_009_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/turtle.py:336-359,24,25,datasets/python3/function/mCC_BT/python_function_009_mCC_BT
+python_function_009_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mCC_EOL/python_function_009_mCC_EOL
+python_function_009_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/turtle.py:336-359,24,25,datasets/python3/function/mCF_A/python_function_009_mCF_A
+python_function_009_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/turtle.py:336-359,24,23,datasets/python3/function/mCF_R/python_function_009_mCF_R
+python_function_009_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mCW_A/python_function_009_mCW_A
+python_function_009_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mCW_R/python_function_009_mCW_R
+python_function_009_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mSRI/python_function_009_mSRI
+python_function_009_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mARI/python_function_009_mARI
+python_function_009_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mRL_N/python_function_009_mRL_N
+python_function_009_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/turtle.py:336-359,24,24,datasets/python3/function/mRL_S/python_function_009_mRL_S
+python_function_010_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/argparse.py:1701-1762,62,63,datasets/python3/function/mCC_BT/python_function_010_mCC_BT
+python_function_010_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mCC_EOL/python_function_010_mCC_EOL
+python_function_010_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/argparse.py:1701-1762,62,63,datasets/python3/function/mCF_A/python_function_010_mCF_A
+python_function_010_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/argparse.py:1701-1762,62,61,datasets/python3/function/mCF_R/python_function_010_mCF_R
+python_function_010_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mCW_A/python_function_010_mCW_A
+python_function_010_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mCW_R/python_function_010_mCW_R
+python_function_010_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mSRI/python_function_010_mSRI
+python_function_010_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mARI/python_function_010_mARI
+python_function_010_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mRL_N/python_function_010_mRL_N
+python_function_010_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/argparse.py:1701-1762,62,62,datasets/python3/function/mRL_S/python_function_010_mRL_S
+python_function_011_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/multiprocessing/pool.py:396-423,28,29,datasets/python3/function/mCC_BT/python_function_011_mCC_BT
+python_function_011_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mCC_EOL/python_function_011_mCC_EOL
+python_function_011_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/multiprocessing/pool.py:396-423,28,29,datasets/python3/function/mCF_A/python_function_011_mCF_A
+python_function_011_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/multiprocessing/pool.py:396-423,28,27,datasets/python3/function/mCF_R/python_function_011_mCF_R
+python_function_011_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mCW_A/python_function_011_mCW_A
+python_function_011_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mCW_R/python_function_011_mCW_R
+python_function_011_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mSRI/python_function_011_mSRI
+python_function_011_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mARI/python_function_011_mARI
+python_function_011_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mRL_N/python_function_011_mRL_N
+python_function_011_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/multiprocessing/pool.py:396-423,28,28,datasets/python3/function/mRL_S/python_function_011_mRL_S
+python_function_012_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/ast.py:1684-1706,23,24,datasets/python3/function/mCC_BT/python_function_012_mCC_BT
+python_function_012_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mCC_EOL/python_function_012_mCC_EOL
+python_function_012_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/ast.py:1684-1706,23,24,datasets/python3/function/mCF_A/python_function_012_mCF_A
+python_function_012_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/ast.py:1684-1706,23,22,datasets/python3/function/mCF_R/python_function_012_mCF_R
+python_function_012_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mCW_A/python_function_012_mCW_A
+python_function_012_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mCW_R/python_function_012_mCW_R
+python_function_012_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mSRI/python_function_012_mSRI
+python_function_012_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mARI/python_function_012_mARI
+python_function_012_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mRL_N/python_function_012_mRL_N
+python_function_012_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/ast.py:1684-1706,23,23,datasets/python3/function/mRL_S/python_function_012_mRL_S
+python_function_013_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/msvc9compiler.py:339-420,82,83,datasets/python3/function/mCC_BT/python_function_013_mCC_BT
+python_function_013_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mCC_EOL/python_function_013_mCC_EOL
+python_function_013_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/msvc9compiler.py:339-420,82,83,datasets/python3/function/mCF_A/python_function_013_mCF_A
+python_function_013_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/msvc9compiler.py:339-420,82,81,datasets/python3/function/mCF_R/python_function_013_mCF_R
+python_function_013_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mCW_A/python_function_013_mCW_A
+python_function_013_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mCW_R/python_function_013_mCW_R
+python_function_013_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mSRI/python_function_013_mSRI
+python_function_013_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mARI/python_function_013_mARI
+python_function_013_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mRL_N/python_function_013_mRL_N
+python_function_013_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/distutils/msvc9compiler.py:339-420,82,82,datasets/python3/function/mRL_S/python_function_013_mRL_S
+python_function_014_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/aifc.py:869-889,21,22,datasets/python3/function/mCC_BT/python_function_014_mCC_BT
+python_function_014_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mCC_EOL/python_function_014_mCC_EOL
+python_function_014_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/aifc.py:869-889,21,22,datasets/python3/function/mCF_A/python_function_014_mCF_A
+python_function_014_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/aifc.py:869-889,21,20,datasets/python3/function/mCF_R/python_function_014_mCF_R
+python_function_014_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mCW_A/python_function_014_mCW_A
+python_function_014_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mCW_R/python_function_014_mCW_R
+python_function_014_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mSRI/python_function_014_mSRI
+python_function_014_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mARI/python_function_014_mARI
+python_function_014_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mRL_N/python_function_014_mRL_N
+python_function_014_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/aifc.py:869-889,21,21,datasets/python3/function/mRL_S/python_function_014_mRL_S
+python_function_015_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/pydoc.py:739-858,120,121,datasets/python3/function/mCC_BT/python_function_015_mCC_BT
+python_function_015_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mCC_EOL/python_function_015_mCC_EOL
+python_function_015_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/pydoc.py:739-858,120,121,datasets/python3/function/mCF_A/python_function_015_mCF_A
+python_function_015_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/pydoc.py:739-858,120,119,datasets/python3/function/mCF_R/python_function_015_mCF_R
+python_function_015_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mCW_A/python_function_015_mCW_A
+python_function_015_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mCW_R/python_function_015_mCW_R
+python_function_015_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mSRI/python_function_015_mSRI
+python_function_015_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mARI/python_function_015_mARI
+python_function_015_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mRL_N/python_function_015_mRL_N
+python_function_015_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/pydoc.py:739-858,120,120,datasets/python3/function/mRL_S/python_function_015_mRL_S
+python_function_016_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/inspect.py:1000-1043,44,45,datasets/python3/function/mCC_BT/python_function_016_mCC_BT
+python_function_016_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mCC_EOL/python_function_016_mCC_EOL
+python_function_016_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/inspect.py:1000-1043,44,45,datasets/python3/function/mCF_A/python_function_016_mCF_A
+python_function_016_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/inspect.py:1000-1043,44,43,datasets/python3/function/mCF_R/python_function_016_mCF_R
+python_function_016_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mCW_A/python_function_016_mCW_A
+python_function_016_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mCW_R/python_function_016_mCW_R
+python_function_016_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mSRI/python_function_016_mSRI
+python_function_016_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mARI/python_function_016_mARI
+python_function_016_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mRL_N/python_function_016_mRL_N
+python_function_016_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/inspect.py:1000-1043,44,44,datasets/python3/function/mRL_S/python_function_016_mRL_S
+python_function_017_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/msilib/__init__.py:287-326,40,41,datasets/python3/function/mCC_BT/python_function_017_mCC_BT
+python_function_017_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mCC_EOL/python_function_017_mCC_EOL
+python_function_017_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/msilib/__init__.py:287-326,40,41,datasets/python3/function/mCF_A/python_function_017_mCF_A
+python_function_017_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/msilib/__init__.py:287-326,40,39,datasets/python3/function/mCF_R/python_function_017_mCF_R
+python_function_017_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mCW_A/python_function_017_mCW_A
+python_function_017_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mCW_R/python_function_017_mCW_R
+python_function_017_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mSRI/python_function_017_mSRI
+python_function_017_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mARI/python_function_017_mARI
+python_function_017_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mRL_N/python_function_017_mRL_N
+python_function_017_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/msilib/__init__.py:287-326,40,40,datasets/python3/function/mRL_S/python_function_017_mRL_S
+python_function_018_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,46,datasets/python3/function/mCC_BT/python_function_018_mCC_BT
+python_function_018_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mCC_EOL/python_function_018_mCC_EOL
+python_function_018_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,46,datasets/python3/function/mCF_A/python_function_018_mCF_A
+python_function_018_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,44,datasets/python3/function/mCF_R/python_function_018_mCF_R
+python_function_018_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mCW_A/python_function_018_mCW_A
+python_function_018_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mCW_R/python_function_018_mCW_R
+python_function_018_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mSRI/python_function_018_mSRI
+python_function_018_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mARI/python_function_018_mARI
+python_function_018_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mRL_N/python_function_018_mRL_N
+python_function_018_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/distutils/command/bdist_dumb.py:79-123,45,45,datasets/python3/function/mRL_S/python_function_018_mRL_S
+python_function_019_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/configparser.py:468-520,53,54,datasets/python3/function/mCC_BT/python_function_019_mCC_BT
+python_function_019_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mCC_EOL/python_function_019_mCC_EOL
+python_function_019_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/configparser.py:468-520,53,54,datasets/python3/function/mCF_A/python_function_019_mCF_A
+python_function_019_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/configparser.py:468-520,53,52,datasets/python3/function/mCF_R/python_function_019_mCF_R
+python_function_019_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mCW_A/python_function_019_mCW_A
+python_function_019_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mCW_R/python_function_019_mCW_R
+python_function_019_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mSRI/python_function_019_mSRI
+python_function_019_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mARI/python_function_019_mARI
+python_function_019_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mRL_N/python_function_019_mRL_N
+python_function_019_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/configparser.py:468-520,53,53,datasets/python3/function/mRL_S/python_function_019_mRL_S
+python_function_020_mCC_BT,python3,function,1,mCC_BT,1,comment added between tokens,cpython:Lib/zipapp.py:156-202,47,48,datasets/python3/function/mCC_BT/python_function_020_mCC_BT
+python_function_020_mCC_EOL,python3,function,2,mCC_EOL,1,comment added at end of line,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mCC_EOL/python_function_020_mCC_EOL
+python_function_020_mCF_A,python3,function,3,mCF_A,1,formatting newline added,cpython:Lib/zipapp.py:156-202,47,48,datasets/python3/function/mCF_A/python_function_020_mCF_A
+python_function_020_mCF_R,python3,function,4,mCF_R,1,formatting newline removed,cpython:Lib/zipapp.py:156-202,47,46,datasets/python3/function/mCF_R/python_function_020_mCF_R
+python_function_020_mCW_A,python3,function,5,mCW_A,1,whitespace added,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mCW_A/python_function_020_mCW_A
+python_function_020_mCW_R,python3,function,6,mCW_R,1,whitespace removed,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mCW_R/python_function_020_mCW_R
+python_function_020_mSRI,python3,function,7,mSRI,2,systematic identifier rename,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mSRI/python_function_020_mSRI
+python_function_020_mARI,python3,function,8,mARI,2,single identifier occurrence renamed,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mARI/python_function_020_mARI
+python_function_020_mRL_N,python3,function,9,mRL_N,2,number literal changed,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mRL_N/python_function_020_mRL_N
+python_function_020_mRL_S,python3,function,10,mRL_S,2,string literal changed,cpython:Lib/zipapp.py:156-202,47,47,datasets/python3/function/mRL_S/python_function_020_mRL_S

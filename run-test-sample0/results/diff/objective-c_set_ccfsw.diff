@@ -1,0 +1,25 @@
+--- results/antlr/objective-c_set_ccfsw.txt	2026-05-21 05:24:42.500906751 +0900
++++ results/tree-sitter/objective-c_set_ccfsw.txt	2026-05-21 05:24:47.256729856 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/objective-c
++-d	run-test-sample/tree-sitter/objective-c
+ -l	objective-c
+--o	run-test-sample/results/antlr/objective-c_set
++-o	run-test-sample/results/tree-sitter/objective-c_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,6 +11,9 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	22	44	/media/workspace/master/CCFinderSW/run-test-sample/antlr/objective-c/sample_a.m
+-1	22	44	/media/workspace/master/CCFinderSW/run-test-sample/antlr/objective-c/sample_b.m
++0	22	130	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/objective-c/sample_a.m
++1	22	130	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/objective-c/sample_b.m
+ #clone_sets
++cloneID:1
++	0:1,1 - 22,3
++	1:1,1 - 22,3

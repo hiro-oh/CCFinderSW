@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/antlr/cpp
+-l	cpp
+-o	run-test-sample/results/antlr/cpp_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+cpp{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	24	115	/media/workspace/master/CCFinderSW/run-test-sample/antlr/cpp/sample_b.cpp
+1	24	115	/media/workspace/master/CCFinderSW/run-test-sample/antlr/cpp/sample_a.cpp
+#clone_pairs
+cloneID:1
+	0:5,2 - 25,4
+	1:5,2 - 25,4
+cloneID:1
+	1:5,2 - 25,4
+	0:5,2 - 25,4

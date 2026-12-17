@@ -1,0 +1,16 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/antlr/php
+-l	php
+-o	run-test-sample/results/antlr/php_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+php{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	21	1	/media/workspace/master/CCFinderSW/run-test-sample/antlr/php/sample_a.php
+1	21	1	/media/workspace/master/CCFinderSW/run-test-sample/antlr/php/sample_b.php
+#clone_sets

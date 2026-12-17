@@ -1,0 +1,24 @@
+--- results/antlr/lua_pair_ccfsw.txt	2026-05-21 05:24:41.339950099 +0900
++++ results/tree-sitter/lua_pair_ccfsw.txt	2026-05-21 05:24:41.866930411 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/lua
++-d	run-test-sample/tree-sitter/lua
+ -l	lua
+--o	run-test-sample/results/antlr/lua_pair
++-o	run-test-sample/results/tree-sitter/lua_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	19	91	/media/workspace/master/CCFinderSW/run-test-sample/antlr/lua/sample_a.lua
+-1	19	91	/media/workspace/master/CCFinderSW/run-test-sample/antlr/lua/sample_b.lua
++0	19	91	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/lua/sample_a.lua
++1	19	91	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/lua/sample_b.lua
+ #clone_pairs
+ cloneID:1
+ 	0:2,2 - 20,30

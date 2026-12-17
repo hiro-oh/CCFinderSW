@@ -1,0 +1,24 @@
+--- results/antlr/ecmascript_set_ccfsw.txt	2026-05-21 05:24:35.911153678 +0900
++++ results/tree-sitter/ecmascript_set_ccfsw.txt	2026-05-21 05:24:37.598090266 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/ecmascript
++-d	run-test-sample/tree-sitter/ecmascript
+ -l	ecmascript
+--o	run-test-sample/results/antlr/ecmascript_set
++-o	run-test-sample/results/tree-sitter/ecmascript_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	19	105	/media/workspace/master/CCFinderSW/run-test-sample/antlr/ecmascript/sample_b.js
+-1	19	105	/media/workspace/master/CCFinderSW/run-test-sample/antlr/ecmascript/sample_a.js
++0	19	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/ecmascript/sample_b.js
++1	19	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/ecmascript/sample_a.js
+ #clone_sets
+ cloneID:1
+ 	0:1,1 - 19,29

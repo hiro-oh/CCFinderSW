@@ -1,0 +1,24 @@
+--- results/antlr/html_set_ccfsw.txt	2026-05-21 05:24:38.987038152 +0900
++++ results/tree-sitter/html_set_ccfsw.txt	2026-05-21 05:24:39.794007924 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/html
++-d	run-test-sample/tree-sitter/html
+ -l	html
+--o	run-test-sample/results/antlr/html_set
++-o	run-test-sample/results/tree-sitter/html_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	21	152	/media/workspace/master/CCFinderSW/run-test-sample/antlr/html/sample_a.html
+-1	21	152	/media/workspace/master/CCFinderSW/run-test-sample/antlr/html/sample_b.html
++0	21	164	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/html/sample_a.html
++1	21	164	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/html/sample_b.html
+ #clone_sets
+ cloneID:1
+ 	0:1,1 - 21,9

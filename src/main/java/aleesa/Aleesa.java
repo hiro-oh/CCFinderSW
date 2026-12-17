@@ -12,6 +12,9 @@ import org.antlr.v4.runtime.tree.ParseTree;
 import java.io.File;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
@@ -60,6 +63,25 @@ public class Aleesa {
         System.out.println((isRecursive ? "recursive " : "") + "skip = " + skipRegex);
         System.out.println("reserved = " + reservedRegex);
         System.out.println("string = " + strRegex);
+        saveRegexArtifacts();
+    }
+
+    private void saveRegexArtifacts() {
+        Path repoDir = getRepoDir();
+        Path base = repoDir.resolve("run-test-sample").resolve("antlr").resolve("litmus").resolve("regex").resolve(language);
+        try {
+            Files.createDirectories(base);
+            Files.writeString(base.resolve("skip.txt"), skipRegex + System.lineSeparator(), StandardCharsets.UTF_8);
+            Files.writeString(base.resolve("reserved.txt"), reservedRegex + System.lineSeparator(), StandardCharsets.UTF_8);
+            Files.writeString(base.resolve("str.txt"), strRegex + System.lineSeparator(), StandardCharsets.UTF_8);
+        } catch (IOException e) {
+            System.out.println("Failed to write regex artifacts: " + e.getMessage());
+        }
+    }
+
+    private Path getRepoDir() {
+        String repoDir = System.getProperty("ccfindersw.repo.dir");
+        return repoDir != null ? Paths.get(repoDir) : Paths.get(System.getProperty("user.dir"));
     }
 
     public void generateOneLanguage(File aFileList) {

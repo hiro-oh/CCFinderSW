@@ -1,0 +1,19 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/antlr/ecmascript
+-l	ecmascript
+-o	run-test-sample/results/antlr/ecmascript_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+ecmascript{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	19	105	/media/workspace/master/CCFinderSW/run-test-sample/antlr/ecmascript/sample_b.js
+1	19	105	/media/workspace/master/CCFinderSW/run-test-sample/antlr/ecmascript/sample_a.js
+#clone_sets
+cloneID:1
+	0:1,1 - 19,29
+	1:1,1 - 19,29

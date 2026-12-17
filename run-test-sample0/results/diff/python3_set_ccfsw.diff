@@ -1,0 +1,24 @@
+--- results/antlr/python3_set_ccfsw.txt	2026-05-21 05:24:52.705528528 +0900
++++ results/tree-sitter/python3_set_ccfsw.txt	2026-05-21 05:24:54.192473833 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/python3
++-d	run-test-sample/tree-sitter/python3
+ -l	python3
+--o	run-test-sample/results/antlr/python3_set
++-o	run-test-sample/results/tree-sitter/python3_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	17	77	/media/workspace/master/CCFinderSW/run-test-sample/antlr/python3/sample_b.py
+-1	17	77	/media/workspace/master/CCFinderSW/run-test-sample/antlr/python3/sample_a.py
++0	17	76	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/python3/sample_b.py
++1	17	76	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/python3/sample_a.py
+ #clone_sets
+ cloneID:1
+ 	0:1,1 - 17,29

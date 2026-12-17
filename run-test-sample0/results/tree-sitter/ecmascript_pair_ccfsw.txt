@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/ecmascript
+-l	ecmascript
+-o	run-test-sample/results/tree-sitter/ecmascript_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+ecmascript{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	19	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/ecmascript/sample_b.js
+1	19	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/ecmascript/sample_a.js
+#clone_pairs
+cloneID:1
+	0:2,2 - 20,30
+	1:2,2 - 20,30
+cloneID:1
+	1:2,2 - 20,30
+	0:2,2 - 20,30

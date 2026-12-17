@@ -1,0 +1,28 @@
+--- results/antlr/php_pair_ccfsw.txt	2026-05-21 05:24:47.380725259 +0900
++++ results/tree-sitter/php_pair_ccfsw.txt	2026-05-21 05:24:50.011627882 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/php
++-d	run-test-sample/tree-sitter/php
+ -l	php
+--o	run-test-sample/results/antlr/php_pair
++-o	run-test-sample/results/tree-sitter/php_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,6 +11,12 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	21	1	/media/workspace/master/CCFinderSW/run-test-sample/antlr/php/sample_a.php
+-1	21	1	/media/workspace/master/CCFinderSW/run-test-sample/antlr/php/sample_b.php
++0	21	115	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/php/sample_a.php
++1	21	115	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/php/sample_b.php
+ #clone_pairs
++cloneID:1
++	0:2,2 - 22,5
++	1:2,2 - 22,5
++cloneID:1
++	1:2,2 - 22,5
++	0:2,2 - 22,5

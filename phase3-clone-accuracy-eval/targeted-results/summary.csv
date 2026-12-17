@@ -1,0 +1,13 @@
+case,language,mode,status,pair_count,detected
+utf8-python,python3,normal,ok,1,1
+utf8-python,python3,antlr,ok,1,1
+utf8-python,python3,tree-sitter,ok,0,0
+csharp-duplicate,csharp,normal,ok,1,1
+csharp-duplicate,csharp,antlr,ok,0,0
+csharp-duplicate,csharp,tree-sitter,ok,1,1
+php-duplicate,php,normal,ok,1,1
+php-duplicate,php,antlr,ok,0,0
+php-duplicate,php,tree-sitter,ok,1,1
+csharp-type-builtin,csharp,normal,ok,0,0
+csharp-type-builtin,csharp,antlr,ok,0,0
+csharp-type-builtin,csharp,tree-sitter,ok,0,0

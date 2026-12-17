@@ -1,0 +1,16 @@
+#version	CCFinderSW 1.0
+#option
+-d	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-type-builtin
+-l	csharp
+-o	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted-results/csharp-type-builtin-antlr
+-t	50
+-charset	UTF-8
+#rule_constructor
+csharp{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	6	25	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-type-builtin/mutant.cs
+1	6	25	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-type-builtin/original.cs
+#clone_pairs

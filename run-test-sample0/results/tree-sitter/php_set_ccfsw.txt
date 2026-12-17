@@ -1,0 +1,19 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/php
+-l	php
+-o	run-test-sample/results/tree-sitter/php_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+php{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	21	115	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/php/sample_a.php
+1	21	115	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/php/sample_b.php
+#clone_sets
+cloneID:1
+	0:1,1 - 21,4
+	1:1,1 - 21,4

@@ -1,0 +1,8 @@
+{
+  "seed": 20260702,
+  "sample_count_per_language_granularity": 20,
+  "distractor_count_per_case": 4,
+  "mif_commit": "3af283c4d24848dbb7a38a63c2e13e302ebc24da",
+  "cpython_commit": "b4e48a444ea02921ce4b701fe165e6cfd4cf5845",
+  "case_count": 800
+}

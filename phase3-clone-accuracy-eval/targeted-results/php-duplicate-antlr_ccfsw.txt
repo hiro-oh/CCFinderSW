@@ -1,0 +1,16 @@
+#version	CCFinderSW 1.0
+#option
+-d	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/php-duplicate
+-l	php
+-o	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted-results/php-duplicate-antlr
+-t	50
+-charset	UTF-8
+#rule_constructor
+php{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	20	1	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/php-duplicate/original.php
+1	20	1	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/php-duplicate/mutant.php
+#clone_pairs

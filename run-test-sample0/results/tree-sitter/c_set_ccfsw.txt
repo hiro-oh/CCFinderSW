@@ -1,0 +1,19 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/c
+-l	c
+-o	run-test-sample/results/tree-sitter/c_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+c{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	24	108	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/c/sample_b.c
+1	24	108	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/c/sample_a.c
+#clone_sets
+cloneID:1
+	0:1,1 - 24,3
+	1:1,1 - 24,3

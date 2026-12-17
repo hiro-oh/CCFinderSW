@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-duplicate
+-l	csharp
+-o	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted-results/csharp-duplicate-normal
+-t	50
+-charset	UTF-8
+#rule_constructor
+csharp{
+	comment_file	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/runtime/dist/comment/csharp_comment.txt
+	reserved_file	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/runtime/dist/reserved/csharp_reserved.txt
+}
+#source_files
+0	11	62	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-duplicate/mutant.cs
+1	11	62	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-duplicate/original.cs
+#clone_pairs
+cloneID:1
+	0:2,2 - 12,4
+	1:2,2 - 12,4
+cloneID:1
+	1:2,2 - 12,4
+	0:2,2 - 12,4

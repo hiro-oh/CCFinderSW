@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <title>Clone Sample</title>
+</head>
+<body>
+  <section class="report">
+    <h1>Report</h1>
+    <ul>
+      <li data-value="1">Alpha</li>
+      <li data-value="2">Beta</li>
+      <li data-value="3">Gamma</li>
+    </ul>
+  </section>
+  <script>
+    const values = [1, 2, 3, 4];
+    const total = values.reduce((sum, value) => sum + value, 0);
+    document.body.setAttribute("data-total", total);
+  </script>
+</body>
+</html>

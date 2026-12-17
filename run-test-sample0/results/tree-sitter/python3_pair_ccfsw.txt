@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/python3
+-l	python3
+-o	run-test-sample/results/tree-sitter/python3_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+python3{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	17	76	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/python3/sample_b.py
+1	17	76	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/python3/sample_a.py
+#clone_pairs
+cloneID:1
+	0:2,2 - 18,30
+	1:2,2 - 18,30
+cloneID:1
+	1:2,2 - 18,30
+	0:2,2 - 18,30

@@ -1,0 +1,24 @@
+--- results/antlr/csharp_set_ccfsw.txt	2026-05-21 05:24:29.447397974 +0900
++++ results/tree-sitter/csharp_set_ccfsw.txt	2026-05-21 05:24:34.636201703 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/csharp
++-d	run-test-sample/tree-sitter/csharp
+ -l	csharp
+--o	run-test-sample/results/antlr/csharp_set
++-o	run-test-sample/results/tree-sitter/csharp_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	21	52	/media/workspace/master/CCFinderSW/run-test-sample/antlr/csharp/sample_a.cs
+-1	21	52	/media/workspace/master/CCFinderSW/run-test-sample/antlr/csharp/sample_b.cs
++0	21	110	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/csharp/sample_a.cs
++1	21	110	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/csharp/sample_b.cs
+ #clone_sets
+ cloneID:1
+ 	0:1,1 - 21,3

@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/samples/php
+-l	php
+-o	phase1-tree-sitter-eval/results/php
+-t	50
+-charset	UTF-8
+#rule_constructor
+php{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	7	20	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/samples/php/case.php
+#clone_sets

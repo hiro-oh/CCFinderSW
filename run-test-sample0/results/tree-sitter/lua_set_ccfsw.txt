@@ -1,0 +1,19 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/lua
+-l	lua
+-o	run-test-sample/results/tree-sitter/lua_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+lua{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	19	91	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/lua/sample_a.lua
+1	19	91	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/lua/sample_b.lua
+#clone_sets
+cloneID:1
+	0:1,1 - 19,29
+	1:1,1 - 19,29

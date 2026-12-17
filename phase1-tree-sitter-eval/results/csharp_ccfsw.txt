@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/samples/csharp
+-l	csharp
+-o	phase1-tree-sitter-eval/results/csharp
+-t	50
+-charset	UTF-8
+#rule_constructor
+csharp{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	1	16	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/samples/csharp/case.cs
+#clone_sets

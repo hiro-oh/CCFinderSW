@@ -1,0 +1,18 @@
+{
+  "date": "2026-07-02T06:37:05+0900",
+  "platform": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+  "java": "openjdk version \"17.0.19\" 2026-04-21",
+  "tree_sitter": "tree-sitter 0.26.8",
+  "python": "3.10.12 (main, Mar  3 2026, 11:56:32) [GCC 11.4.0]",
+  "jar": "/media/workspace/master/CCFinderSW/build/libs/CCFinderSW-1.0.jar",
+  "jar_sha256": "461d751ff386a621c804808edb324a2b5a97020ba899ffce5524ed8e741a6a52",
+  "git_head": "770c4714b0f285fe2885077ade17b0b629125ebf",
+  "parameters": {
+    "threshold": 50,
+    "tks": 12,
+    "range": 2,
+    "subsume_tolerance": 0.15
+  },
+  "case_count": 800,
+  "mode_run_count": 2400
+}

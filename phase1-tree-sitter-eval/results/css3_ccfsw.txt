@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/samples/css3
+-l	css3
+-o	phase1-tree-sitter-eval/results/css3
+-t	50
+-charset	UTF-8
+#rule_constructor
+css3{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	1	13	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/samples/css3/case.css
+#clone_sets

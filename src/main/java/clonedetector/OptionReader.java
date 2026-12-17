@@ -83,7 +83,41 @@ public class OptionReader {
         } catch (URISyntaxException e) {
             e.printStackTrace();
         }
-        return searchCommentReservedDirectory(path.getParent().getParent().toString());
+        String result = null;
+        if (path != null) {
+            result = searchCommentReservedDirectory(path.getParent().getParent().toString());
+        }
+        if (result != null) {
+            return result;
+        }
+        String repoDir = System.getProperty("ccfindersw.repo.dir");
+        if (repoDir != null) {
+            result = searchCommentReservedDirectory(repoDir);
+            if (result != null) {
+                return result;
+            }
+        }
+        try {
+            Path cwd = Paths.get(System.getProperty("user.dir"));
+            result = searchCommentReservedDirectory(cwd.toString());
+            if (result != null) {
+                return result;
+            }
+            if (path != null) {
+                Path parent = path;
+                for (int i = 0; i < 3 && parent != null; i++) {
+                    parent = parent.getParent();
+                }
+                if (parent != null) {
+                    result = searchCommentReservedDirectory(parent.toString());
+                    if (result != null) {
+                        return result;
+                    }
+                }
+            }
+        } catch (Exception ignored) {
+        }
+        return null;
     }
 
     public static Path getApplicationPath(Class<?> cls) throws URISyntaxException {

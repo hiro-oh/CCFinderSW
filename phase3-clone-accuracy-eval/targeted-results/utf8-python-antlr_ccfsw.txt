@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/utf8-python
+-l	python3
+-o	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted-results/utf8-python-antlr
+-t	50
+-charset	UTF-8
+#rule_constructor
+python3{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	21	88	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/utf8-python/original.py
+1	21	88	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/utf8-python/mutant.py
+#clone_pairs
+cloneID:1
+	0:3,2 - 22,20
+	1:3,2 - 22,20
+cloneID:1
+	1:3,2 - 22,20
+	0:3,2 - 22,20

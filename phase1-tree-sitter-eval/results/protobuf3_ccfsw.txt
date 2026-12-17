@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/samples/protobuf3
+-l	protobuf3
+-o	phase1-tree-sitter-eval/results/protobuf3
+-t	50
+-charset	UTF-8
+#rule_constructor
+protobuf3{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	1	7	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/samples/protobuf3/case.proto
+#clone_sets

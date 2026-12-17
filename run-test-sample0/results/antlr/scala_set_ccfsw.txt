@@ -1,0 +1,19 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/antlr/scala
+-l	scala
+-o	run-test-sample/results/antlr/scala_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+scala{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	17	87	/media/workspace/master/CCFinderSW/run-test-sample/antlr/scala/sample_a.scala
+1	17	87	/media/workspace/master/CCFinderSW/run-test-sample/antlr/scala/sample_b.scala
+#clone_sets
+cloneID:1
+	0:1,1 - 17,3
+	1:1,1 - 17,3

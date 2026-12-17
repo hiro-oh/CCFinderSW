@@ -1,0 +1,24 @@
+--- results/antlr/golang_pair_ccfsw.txt	2026-05-21 05:24:37.714085909 +0900
++++ results/tree-sitter/golang_pair_ccfsw.txt	2026-05-21 05:24:38.331062755 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/golang
++-d	run-test-sample/tree-sitter/golang
+ -l	golang
+--o	run-test-sample/results/antlr/golang_pair
++-o	run-test-sample/results/tree-sitter/golang_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	25	114	/media/workspace/master/CCFinderSW/run-test-sample/antlr/golang/sample_b.go
+-1	25	114	/media/workspace/master/CCFinderSW/run-test-sample/antlr/golang/sample_a.go
++0	25	114	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/golang/sample_b.go
++1	25	114	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/golang/sample_a.go
+ #clone_pairs
+ cloneID:1
+ 	0:2,2 - 26,4

@@ -1,0 +1,72 @@
+{
+  "csharp": {
+    "grammar": "../treesitter-grammars/tree-sitter-c-sharp",
+    "query": "../treesitter-grammars/tree-sitter-c-sharp/queries/highlights.scm",
+    "tsLanguageName": "c-sharp"
+  },
+  "css3": {
+    "grammar": "../treesitter-grammars/tree-sitter-css",
+    "query": "../treesitter-grammars/tree-sitter-css/queries/highlights.scm",
+    "tsLanguageName": "css"
+  },
+  "kotlin": {
+    "grammar": "/tmp/ccfsw_ts_phase1_grammars/tree-sitter-kotlin",
+    "query": "/tmp/ccfsw_ts_phase1_grammars/tree-sitter-kotlin/queries/highlights.scm",
+    "tsLanguageName": "kotlin"
+  },
+  "lua": {
+    "grammar": "../treesitter-grammars/tree-sitter-lua",
+    "query": "../treesitter-grammars/tree-sitter-lua/queries/highlights.scm",
+    "tsLanguageName": "lua"
+  },
+  "php": {
+    "grammar": "../treesitter-grammars/tree-sitter-php",
+    "query": "../treesitter-grammars/tree-sitter-php/queries/highlights.scm",
+    "tsLanguageName": "php"
+  },
+  "prolog-custom": {
+    "grammar": "/tmp/ccfsw_ts_phase1_grammars/tree-sitter-prolog",
+    "query": "queries/prolog-ccfsw.scm",
+    "tsLanguageName": "prolog"
+  },
+  "protobuf3": {
+    "grammar": "/tmp/ccfsw_ts_phase1_grammars/tree-sitter-proto",
+    "query": "/tmp/ccfsw_ts_phase1_grammars/tree-sitter-proto/queries/highlights.scm",
+    "tsLanguageName": "proto"
+  },
+  "bash": {
+    "grammar": "../treesitter-grammars/tree-sitter-bash",
+    "query": "../treesitter-grammars/tree-sitter-bash/queries/highlights.scm",
+    "tsLanguageName": "bash"
+  },
+  "haskell": {
+    "grammar": "../treesitter-grammars/tree-sitter-haskell",
+    "query": "../treesitter-grammars/tree-sitter-haskell/queries/highlights.scm",
+    "tsLanguageName": "haskell"
+  },
+  "julia": {
+    "grammar": "../treesitter-grammars/tree-sitter-julia",
+    "query": "../treesitter-grammars/tree-sitter-julia/queries/highlights.scm",
+    "tsLanguageName": "julia"
+  },
+  "ocaml": {
+    "grammar": "../treesitter-grammars/tree-sitter-ocaml",
+    "query": "../treesitter-grammars/tree-sitter-ocaml/queries/highlights.scm",
+    "tsLanguageName": "ocaml"
+  },
+  "ruby": {
+    "grammar": "../treesitter-grammars/tree-sitter-ruby",
+    "query": "../treesitter-grammars/tree-sitter-ruby/queries/highlights.scm",
+    "tsLanguageName": "ruby"
+  },
+  "rust": {
+    "grammar": "../treesitter-grammars/tree-sitter-rust",
+    "query": "../treesitter-grammars/tree-sitter-rust/queries/highlights.scm",
+    "tsLanguageName": "rust"
+  },
+  "ql": {
+    "grammar": "../treesitter-grammars/tree-sitter-ql",
+    "query": "../treesitter-grammars/tree-sitter-ql/queries/highlights.scm",
+    "tsLanguageName": "ql"
+  }
+}

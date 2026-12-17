@@ -1,0 +1,19 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/xml
+-l	xml
+-o	run-test-sample/results/tree-sitter/xml_set
+-t	50
+-charset	UTF-8
+#rule_constructor
+xml{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	12	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/xml/sample_a.xml
+1	12	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/xml/sample_b.xml
+#clone_sets
+cloneID:1
+	0:1,1 - 12,11
+	1:1,1 - 12,11

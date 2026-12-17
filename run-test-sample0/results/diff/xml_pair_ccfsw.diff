@@ -1,0 +1,24 @@
+--- results/antlr/xml_pair_ccfsw.txt	2026-05-21 05:25:11.029861778 +0900
++++ results/tree-sitter/xml_pair_ccfsw.txt	2026-05-21 05:25:11.643839714 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/xml
++-d	run-test-sample/tree-sitter/xml
+ -l	xml
+--o	run-test-sample/results/antlr/xml_pair
++-o	run-test-sample/results/tree-sitter/xml_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	12	92	/media/workspace/master/CCFinderSW/run-test-sample/antlr/xml/sample_a.xml
+-1	12	92	/media/workspace/master/CCFinderSW/run-test-sample/antlr/xml/sample_b.xml
++0	12	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/xml/sample_a.xml
++1	12	98	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/xml/sample_b.xml
+ #clone_pairs
+ cloneID:1
+ 	0:2,2 - 13,12

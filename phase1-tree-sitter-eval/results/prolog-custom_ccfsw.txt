@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/samples/prolog
+-l	prolog-custom
+-o	phase1-tree-sitter-eval/results/prolog-custom
+-t	50
+-charset	UTF-8
+#rule_constructor
+prolog-custom{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	1	6	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/samples/prolog/case.pl
+#clone_sets

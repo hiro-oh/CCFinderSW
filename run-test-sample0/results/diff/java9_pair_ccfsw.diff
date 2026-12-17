@@ -1,0 +1,24 @@
+--- results/antlr/java9_pair_ccfsw.txt	2026-05-21 05:24:39.915003392 +0900
++++ results/tree-sitter/java9_pair_ccfsw.txt	2026-05-21 05:24:40.662975407 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/java9
++-d	run-test-sample/tree-sitter/java9
+ -l	java9
+--o	run-test-sample/results/antlr/java9_pair
++-o	run-test-sample/results/tree-sitter/java9_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,8 +11,8 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	20	108	/media/workspace/master/CCFinderSW/run-test-sample/antlr/java9/sample_b.java
+-1	20	108	/media/workspace/master/CCFinderSW/run-test-sample/antlr/java9/sample_a.java
++0	20	108	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/java9/sample_b.java
++1	20	108	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/java9/sample_a.java
+ #clone_pairs
+ cloneID:1
+ 	0:2,2 - 21,4

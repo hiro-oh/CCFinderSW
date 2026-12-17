@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/config-only
+-l	rust
+-o	phase1-tree-sitter-eval/results/rust
+-t	50
+-charset	UTF-8
+#rule_constructor
+rust{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	3	12	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/config-only/rust.rs
+#clone_sets

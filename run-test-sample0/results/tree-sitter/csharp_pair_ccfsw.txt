@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/csharp
+-l	csharp
+-o	run-test-sample/results/tree-sitter/csharp_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+csharp{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	21	110	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/csharp/sample_a.cs
+1	21	110	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/csharp/sample_b.cs
+#clone_pairs
+cloneID:1
+	0:2,2 - 22,4
+	1:2,2 - 22,4
+cloneID:1
+	1:2,2 - 22,4
+	0:2,2 - 22,4

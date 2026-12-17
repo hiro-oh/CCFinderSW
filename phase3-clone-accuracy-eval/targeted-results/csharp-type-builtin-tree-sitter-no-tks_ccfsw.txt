@@ -1,0 +1,46 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase3-clone-accuracy-eval/targeted/csharp-type-builtin
+-l	csharp
+-o	phase3-clone-accuracy-eval/targeted-results/csharp-type-builtin-tree-sitter-no-tks
+-t	50
+-charset	UTF-8
+#rule_constructor
+csharp{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	6	117	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-type-builtin/mutant.cs
+1	6	117	/media/workspace/master/CCFinderSW/phase3-clone-accuracy-eval/targeted/csharp-type-builtin/original.cs
+#clone_pairs
+cloneID:1
+	0:3,6 - 4,81
+	1:5,6 - 6,69
+cloneID:3
+	0:3,6 - 5,81
+	1:4,6 - 6,69
+cloneID:2
+	0:5,6 - 6,81
+	1:3,6 - 4,69
+cloneID:4
+	0:4,6 - 6,81
+	1:3,6 - 5,69
+cloneID:5
+	0:2,2 - 7,4
+	1:2,2 - 7,4
+cloneID:2
+	1:3,6 - 4,69
+	0:5,6 - 6,81
+cloneID:4
+	1:3,6 - 5,69
+	0:4,6 - 6,81
+cloneID:1
+	1:5,6 - 6,69
+	0:3,6 - 4,81
+cloneID:3
+	1:4,6 - 6,69
+	0:3,6 - 5,81
+cloneID:5
+	1:2,2 - 7,4
+	0:2,2 - 7,4

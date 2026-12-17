@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/objective-c
+-l	objective-c
+-o	run-test-sample/results/tree-sitter/objective-c_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+objective-c{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	22	130	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/objective-c/sample_a.m
+1	22	130	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/objective-c/sample_b.m
+#clone_pairs
+cloneID:1
+	0:2,2 - 23,4
+	1:2,2 - 23,4
+cloneID:1
+	1:2,2 - 23,4
+	0:2,2 - 23,4

@@ -1,0 +1,28 @@
+--- results/antlr/objective-c_pair_ccfsw.txt	2026-05-21 05:24:42.369911639 +0900
++++ results/tree-sitter/objective-c_pair_ccfsw.txt	2026-05-21 05:24:44.878818163 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/objective-c
++-d	run-test-sample/tree-sitter/objective-c
+ -l	objective-c
+--o	run-test-sample/results/antlr/objective-c_pair
++-o	run-test-sample/results/tree-sitter/objective-c_pair
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,6 +11,12 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	22	44	/media/workspace/master/CCFinderSW/run-test-sample/antlr/objective-c/sample_a.m
+-1	22	44	/media/workspace/master/CCFinderSW/run-test-sample/antlr/objective-c/sample_b.m
++0	22	130	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/objective-c/sample_a.m
++1	22	130	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/objective-c/sample_b.m
+ #clone_pairs
++cloneID:1
++	0:2,2 - 23,4
++	1:2,2 - 23,4
++cloneID:1
++	1:2,2 - 23,4
++	0:2,2 - 23,4

@@ -1,0 +1,22 @@
+#version	CCFinderSW 1.0
+#option
+-d	run-test-sample/tree-sitter/css3
+-l	css3
+-o	run-test-sample/results/tree-sitter/css3_pair
+-t	50
+-charset	UTF-8
+#rule_constructor
+css3{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	23	89	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/css3/sample_b.css
+1	23	89	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/css3/sample_a.css
+#clone_pairs
+cloneID:1
+	0:2,2 - 24,4
+	1:2,2 - 24,4
+cloneID:1
+	1:2,2 - 24,4
+	0:2,2 - 24,4

@@ -1,0 +1,27 @@
+--- results/antlr/cpp_set_ccfsw.txt	2026-05-21 05:24:24.281594710 +0900
++++ results/tree-sitter/cpp_set_ccfsw.txt	2026-05-21 05:24:29.115410574 +0900
+@@ -1,8 +1,8 @@
+ #version	CCFinderSW 1.0
+ #option
+--d	run-test-sample/antlr/cpp
++-d	run-test-sample/tree-sitter/cpp
+ -l	cpp
+--o	run-test-sample/results/antlr/cpp_set
++-o	run-test-sample/results/tree-sitter/cpp_set
+ -t	50
+ -charset	UTF-8
+ #rule_constructor
+@@ -11,9 +11,9 @@
+ 	reserved_file	null
+ }
+ #source_files
+-0	24	115	/media/workspace/master/CCFinderSW/run-test-sample/antlr/cpp/sample_b.cpp
+-1	24	115	/media/workspace/master/CCFinderSW/run-test-sample/antlr/cpp/sample_a.cpp
++0	24	125	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/cpp/sample_b.cpp
++1	24	125	/media/workspace/master/CCFinderSW/run-test-sample/tree-sitter/cpp/sample_a.cpp
+ #clone_sets
+ cloneID:1
+-	0:4,1 - 24,3
+-	1:4,1 - 24,3
++	0:1,1 - 24,3
++	1:1,1 - 24,3

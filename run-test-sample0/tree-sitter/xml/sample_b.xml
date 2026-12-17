@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<report>
+  <item name="alpha" value="1">
+    <title>Alpha</title>
+    <description>First sample value</description>
+  </item>
+  <item name="beta" value="2">
+    <title>Beta</title>
+    <description>Second sample value</description>
+  </item>
+  <summary total="3">Complete</summary>
+</report>

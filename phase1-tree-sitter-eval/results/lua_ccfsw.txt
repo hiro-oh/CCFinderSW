@@ -1,0 +1,15 @@
+#version	CCFinderSW 1.0
+#option
+-d	phase1-tree-sitter-eval/samples/lua
+-l	lua
+-o	phase1-tree-sitter-eval/results/lua
+-t	50
+-charset	UTF-8
+#rule_constructor
+lua{
+	comment_file	null
+	reserved_file	null
+}
+#source_files
+0	5	7	/media/workspace/master/CCFinderSW/phase1-tree-sitter-eval/samples/lua/case.lua
+#clone_sets
